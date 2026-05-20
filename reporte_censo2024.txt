@@ -1,0 +1,401 @@
+﻿================================================================
+  REPORTE DE POBLACION — CENSO BOLIVIA 2024
+================================================================
+
+  A) POBLACION TOTAL POR DEPARTAMENTO
+--------------------------------------------
+DEPARTAMENTO                       POBLACION
+--------------------------------------------
+Beni                                  488260
+Chuquisaca                            606027
+Cochabamba                           2016357
+La Paz                               3030917
+Oruro                                 571471
+Pando                                 134194
+Potosí                               861292
+Santa Cruz                           3122605
+Tarija                                534210
+--------------------------------------------
+TOTAL NACIONAL                      11365333
+
+  B) POBLACION POR DEPARTAMENTO Y MUNICIPIO
+------------------------------------------------------------------------------
+DEPARTAMENTO      MUNICIPIO                                          POBLACION
+------------------------------------------------------------------------------
+Beni              Baures                                                  7488
+Beni              Exaltación                                             8012
+Beni              Guayaramerín                                          42031
+Beni              Huacaraje                                               4630
+Beni              Loreto                                                  4269
+Beni              Magdalena                                              12785
+Beni              Puerto Menor de Rurrenabaque                           21240
+Beni              Puerto Siles                                            1091
+Beni              Reyes                                                  11478
+Beni              Riberalta                                             110302
+Beni              San Andrés                                            15570
+Beni              San Borja                                              45798
+Beni              San Ignacio                                            21584
+Beni              San Javier                                              7913
+Beni              San Joaquín                                            6808
+Beni              San Ramón                                              5489
+Beni              Santa Ana                                              18088
+Beni              Santa Rosa                                             11122
+Beni              TIOC-Territorio Indígena Multiétnico                  3973
+Beni              Trinidad                                              128589
+  >> Subtotal Beni: 488260
+------------------------------------------------------------------------------
+Chuquisaca        Alcalá                                                 3768
+Chuquisaca        Azurduy                                                 7903
+Chuquisaca        Camargo                                                14713
+Chuquisaca        Culpina                                                14848
+Chuquisaca        El Villar                                               5654
+Chuquisaca        Huacareta                                               7200
+Chuquisaca        Huacaya (Autonomía Guaraní Chaqueño de Hua           2547
+Chuquisaca        Icla                                                    9155
+Chuquisaca        Incahuasi                                              16484
+Chuquisaca        Las Carreras                                            5016
+Chuquisaca        Macharetí                                              7235
+Chuquisaca        Mojocoya                                                9055
+Chuquisaca        Monteagudo                                             24546
+Chuquisaca        Padilla                                                 9192
+Chuquisaca        Poroma                                                 13649
+Chuquisaca        Presto                                                 12539
+Chuquisaca        San Lucas                                              26715
+Chuquisaca        Sopachuy                                                6942
+Chuquisaca        Sucre                                                 296746
+Chuquisaca        Tarabuco                                               13323
+Chuquisaca        Tarvita                                                16812
+Chuquisaca        Tomina                                                  8509
+Chuquisaca        Villa Abecia                                            5375
+Chuquisaca        Villa Charcas                                          14282
+Chuquisaca        Villa Serrano                                           9107
+Chuquisaca        Villa Vaca Guzmán                                     13282
+Chuquisaca        Yamparáez                                              8480
+Chuquisaca        Yotala                                                  9256
+Chuquisaca        Zudáñez                                              13694
+  >> Subtotal Chuquisaca: 606027
+------------------------------------------------------------------------------
+Cochabamba        Aiquile                                                23123
+Cochabamba        Alalay                                                  3512
+Cochabamba        Anzaldo                                                 7335
+Cochabamba        Arani                                                  11183
+Cochabamba        Arbieto                                                29375
+Cochabamba        Arque                                                  10632
+Cochabamba        Ayopaya                                                21815
+Cochabamba        Bolívar                                                8282
+Cochabamba        Capinota                                               19427
+Cochabamba        Chimoré                                               27521
+Cochabamba        Cliza                                                  21155
+Cochabamba        Cocapata                                               19608
+Cochabamba        Cochabamba                                            665505
+Cochabamba        Colcapirhua                                            66505
+Cochabamba        Colomi                                                 21846
+Cochabamba        Entre Ríos                                            45780
+Cochabamba        Mizque                                                 19896
+Cochabamba        Morochata                                              14720
+Cochabamba        Omereque                                                6700
+Cochabamba        Pasorapa                                                6475
+Cochabamba        Pocona                                                 12258
+Cochabamba        Pojo                                                   11865
+Cochabamba        Puerto Villarroel                                      64595
+Cochabamba        Punata                                                 35248
+Cochabamba        Quillacollo                                           166741
+Cochabamba        Sacaba                                                219092
+Cochabamba        Sacabamba                                               4987
+Cochabamba        San Benito                                             13054
+Cochabamba        Santiváñez                                            7940
+Cochabamba        Shinahota                                              27172
+Cochabamba        Sicaya                                                  3980
+Cochabamba        Sipesipe                                               55908
+Cochabamba        TIOC-Raqaypampa                                         8056
+Cochabamba        Tacachi                                                 1287
+Cochabamba        Tacopaya                                               10750
+Cochabamba        Tapacarí                                              24666
+Cochabamba        Tarata                                                 11273
+Cochabamba        Tiquipaya                                              61840
+Cochabamba        Tiraque                                                18475
+Cochabamba        Toco                                                    7382
+Cochabamba        Tolata                                                  8687
+Cochabamba        Totora                                                 14821
+Cochabamba        Vacas                                                   8409
+Cochabamba        Vila Vila                                               5244
+Cochabamba        Villa Gualberto Villarroel                              3822
+Cochabamba        Villa Rivero                                            8599
+Cochabamba        Villa Tunari                                           93747
+Cochabamba        Vinto                                                  56064
+  >> Subtotal Cochabamba: 2016357
+------------------------------------------------------------------------------
+La Paz            Achacachi                                              47257
+La Paz            Achocalla                                              46188
+La Paz            Alto Beni                                              10585
+La Paz            Apolo                                                  19156
+La Paz            Aucapata                                                6721
+La Paz            Ayata                                                   9029
+La Paz            Ayo Ayo                                                11258
+La Paz            Batallas                                               20607
+La Paz            Cairoma                                                13598
+La Paz            Cajuata                                                15565
+La Paz            Calacoto                                               12219
+La Paz            Calamarca                                              15327
+La Paz            Caquiaviri                                             15570
+La Paz            Caranavi                                               59676
+La Paz            Catacora                                                5351
+La Paz            Chacarilla                                              2052
+La Paz            Charazani                                              15763
+La Paz            Charaña                                                4221
+La Paz            Chua Cocani                                             7226
+La Paz            Chulumani                                              18303
+La Paz            Chuma                                                  17830
+La Paz            Collana                                                 5526
+La Paz            Colquencha                                             12490
+La Paz            Colquiri                                               23505
+La Paz            Comanche                                                5238
+La Paz            Combaya                                                 3529
+La Paz            Copacabana                                             17463
+La Paz            Coripata                                               23530
+La Paz            Corocoro                                               13551
+La Paz            Coroico                                                27711
+La Paz            Curva                                                   6611
+La Paz            Desaguadero                                             7897
+La Paz            El Alto                                               885825
+La Paz            Escoma                                                  8837
+La Paz            Guanay                                                 16386
+La Paz            Huarina                                                 8679
+La Paz            Huatajata                                               5118
+La Paz            Humanata                                                5658
+La Paz            Ichoca                                                  9552
+La Paz            Inquisivi                                              18679
+La Paz            Irupana                                                23279
+La Paz            Ixiamas                                                12595
+La Paz            Jesús de Machaka                                      17016
+La Paz            La (Marka) San Andrés de Machaca                       7936
+La Paz            La Asunta                                              45587
+La Paz            Laja                                                   38652
+La Paz            Luribay                                                10703
+La Paz            Malla                                                   5297
+La Paz            Mapiri                                                 21843
+La Paz            Mecapaca                                               20446
+La Paz            Mocomoco                                               17811
+La Paz            Nazacara de Pacajes                                     4022
+La Paz            Nuestra Señora de La Paz                             757431
+La Paz            Palca                                                  21729
+La Paz            Palos Blancos                                          27137
+La Paz            Papel Pampa                                             6649
+La Paz            Patacamaya                                             25148
+La Paz            Pelechuco                                               9060
+La Paz            Pucarani                                               49850
+La Paz            Puerto Acosta                                          14012
+La Paz            Puerto Mayor de Carabuco                               17336
+La Paz            Puerto Mayor de Guaqui                                  8592
+La Paz            Puerto Pérez                                           7900
+La Paz            Quiabaya                                                4224
+La Paz            Quime                                                  10887
+La Paz            San Buenaventura                                       10105
+La Paz            San Pedro de Curahuara                                  9217
+La Paz            San Pedro de Tiquina                                    9164
+La Paz            Santiago de Callapa                                     8037
+La Paz            Santiago de Huata                                       9287
+La Paz            Santiago de Machaca                                     6805
+La Paz            Sapahaqui                                              16497
+La Paz            Sicasica                                               33885
+La Paz            Sorata                                                 30083
+La Paz            Tacacoma                                                9761
+La Paz            Taraco                                                  7540
+La Paz            Teoponte                                               13379
+La Paz            Tiahuanacu                                             13648
+La Paz            Tipuani                                                 7716
+La Paz            Tito Yupanqui                                           7525
+La Paz            Umala                                                   9102
+La Paz            Viacha                                                113554
+La Paz            Villa Ancoraimes                                       16953
+La Paz            Villa Libertad Licoma                                   7877
+La Paz            Waldo Ballivián                                        6442
+La Paz            Yaco                                                   12296
+La Paz            Yanacachi                                               7615
+  >> Subtotal La Paz: 3030917
+------------------------------------------------------------------------------
+Oruro             Andamarca                                               6311
+Oruro             Antequera                                               3666
+Oruro             Belén de Andamarca                                     3061
+Oruro             Caracollo                                              22850
+Oruro             Carangas                                                1129
+Oruro             Challapata                                             35427
+Oruro             Choquecota                                              2504
+Oruro             Coipasa                                                 1406
+Oruro             Corque                                                 16101
+Oruro             Cruz de Machacamarca                                    1517
+Oruro             Curahuara de Carangas                                   6683
+Oruro             El Choro                                                9997
+Oruro             Escara                                                  4231
+Oruro             Esmeralda                                               3882
+Oruro             Eucaliptus                                              5335
+Oruro             Huachacalla                                             4011
+Oruro             Huanuni                                                20118
+Oruro             La Rivera                                               1262
+Oruro             Machacamarca                                            6120
+Oruro             Oruro                                                 298350
+Oruro             Pampa Aullagas                                          3197
+Oruro             Paria                                                  15764
+Oruro             Pazña                                                  4251
+Oruro             Poopó                                                  9189
+Oruro             Sabaya                                                 15504
+Oruro             Salinas de Garci Mendoza (Autonomía Indígen          15934
+Oruro             Santiago de Huari                                      13502
+Oruro             Santiago de Huayllamarca                                5996
+Oruro             Santuario de Quillacas                                  5161
+Oruro             Todos Santos                                            1140
+Oruro             Toledo                                                 12202
+Oruro             Totora                                                  6637
+Oruro             Turco                                                   5803
+Oruro             Uru Chipaya (Nación Originaria Uru Chipaya)            2355
+Oruro             Yunguyo del Litoral                                      875
+  >> Subtotal Oruro: 571471
+------------------------------------------------------------------------------
+Pando             Bella Flor                                              3630
+Pando             Bolpebra                                                2437
+Pando             Cobija                                                 55114
+Pando             Filadelfia                                              8045
+Pando             Ingavi                                                  2600
+Pando             Nueva Esperanza                                         1598
+Pando             Porvenir                                                9353
+Pando             Puerto Gonzalo Moreno                                  12431
+Pando             Puerto Rico                                             7367
+Pando             San Lorenzo                                             9832
+Pando             San Pedro                                               3518
+Pando             Santa Rosa                                              2889
+Pando             Santos Mercado                                          2347
+Pando             Sena                                                   10522
+Pando             Villa Nueva                                             2511
+  >> Subtotal Pando: 134194
+------------------------------------------------------------------------------
+Potosí           Acasio                                                  4471
+Potosí           Arampampa                                               3666
+Potosí           Atocha                                                  9610
+Potosí           Betanzos                                               31904
+Potosí           Caiza "D"                                              12999
+Potosí           Caripuyo                                                8458
+Potosí           Chaquí                                                 9285
+Potosí           Chayanta                                               16021
+Potosí           Chuquihuta Ayllu Jucumani                               8220
+Potosí           Ckochas                                                14338
+Potosí           Colcha "K"                                             12740
+Potosí           Colquechaca                                            16363
+Potosí           Cotagaita                                              29221
+Potosí           Llallagua                                              41686
+Potosí           Llica                                                   4187
+Potosí           Mojinete                                                1025
+Potosí           Ocurí                                                 14532
+Potosí           Pocoata                                                32641
+Potosí           Porco                                                  14654
+Potosí           Potosí                                               218702
+Potosí           Puna                                                   16389
+Potosí           Ravelo                                                 16909
+Potosí           Sacaca                                                 17205
+Potosí           San Agustín                                            2126
+Potosí           San Antonio de Esmoruco                                 1936
+Potosí           San Pablo                                               3150
+Potosí           San Pedro                                              28416
+Potosí           San Pedro de Macha                                     21011
+Potosí           San Pedro de Quemes                                     1621
+Potosí           TIOC-Jatun Ayllu Yura                                   5819
+Potosí           Tacobamba                                              14366
+Potosí           Tahua                                                   1546
+Potosí           Tinguipaya                                             28942
+Potosí           Tomave                                                  7845
+Potosí           Toro Toro                                              10714
+Potosí           Tupiza                                                 45590
+Potosí           Uncía                                                 22768
+Potosí           Urmiri                                                  3121
+Potosí           Uyuni                                                  35318
+Potosí           Villazón                                              49340
+Potosí           Vitichi                                                10184
+Potosí           Yocalla                                                12253
+  >> Subtotal Potosí: 861292
+------------------------------------------------------------------------------
+Santa Cruz        Ascención de Guarayos                                 34079
+Santa Cruz        Boyuibe                                                 5612
+Santa Cruz        Buena Vista                                            13651
+Santa Cruz        Cabezas                                                32961
+Santa Cruz        Camiri                                                 32285
+Santa Cruz        Charagua (Autonomía Guaraní Charagua Iyamba          38420
+Santa Cruz        Colpa Bélgica                                          6007
+Santa Cruz        Comarapa                                               17195
+Santa Cruz        Concepción                                            30118
+Santa Cruz        Cotoca                                                106603
+Santa Cruz        Cuatro Cañadas                                        25258
+Santa Cruz        Cuevo                                                   5335
+Santa Cruz        El Carmen Rivero Tórrez                                8816
+Santa Cruz        El Puente                                              17290
+Santa Cruz        El Torno                                               55697
+Santa Cruz        Fernández Alonso                                      14610
+Santa Cruz        General Saavedra                                       16598
+Santa Cruz        Gutiérrez (Autonomía Indígena Kereimba Iya          14389
+Santa Cruz        La Guardia                                            147726
+Santa Cruz        Lagunillas                                              5946
+Santa Cruz        Mairana                                                12735
+Santa Cruz        Mineros                                                23110
+Santa Cruz        Montero                                               126886
+Santa Cruz        Moromoro                                                2793
+Santa Cruz        Okinawa Uno                                            10665
+Santa Cruz        Pailón                                                54495
+Santa Cruz        Pampagrande                                             9692
+Santa Cruz        Porongo                                                23126
+Santa Cruz        Portachuelo                                            20743
+Santa Cruz        Postrervalle                                            1806
+Santa Cruz        Pucará                                                 2015
+Santa Cruz        Puerto Quijarro                                        17974
+Santa Cruz        Puerto Suárez                                         17417
+Santa Cruz        Quirusillas                                             3086
+Santa Cruz        Roboré                                                18763
+Santa Cruz        Saipina                                                 6048
+Santa Cruz        Samaipata                                              11843
+Santa Cruz        San Antonio de Lomerio                                  6364
+Santa Cruz        San Carlos                                             18942
+Santa Cruz        San Ignacio                                            67103
+Santa Cruz        San Javier                                             14888
+Santa Cruz        San José                                              40974
+Santa Cruz        San Juan                                               10200
+Santa Cruz        San Julián                                            44909
+Santa Cruz        San Matías                                            15378
+Santa Cruz        San Miguel                                             15239
+Santa Cruz        San Pedro                                              15246
+Santa Cruz        San Rafael                                              8842
+Santa Cruz        San Ramón                                              8541
+Santa Cruz        Santa Cruz de la Sierra                              1610982
+Santa Cruz        Santa Rosa                                             17999
+Santa Cruz        Trigal                                                  2359
+Santa Cruz        Urubichá                                               6555
+Santa Cruz        Vallegrande                                            17249
+Santa Cruz        Warnes                                                151248
+Santa Cruz        Yapacaní                                              57794
+  >> Subtotal Santa Cruz: 3122605
+------------------------------------------------------------------------------
+Tarija            Bermejo                                                36970
+Tarija            Caraparí                                              15559
+Tarija            El Puente                                               9523
+Tarija            Entre Ríos                                            20864
+Tarija            Padcaya                                                17817
+Tarija            San Lorenzo                                            30346
+Tarija            Tarija                                                238749
+Tarija            Uriondo                                                15923
+Tarija            Villa Montes                                           46071
+Tarija            Yacuiba                                                97634
+Tarija            Yunchará                                               4754
+  >> Subtotal Tarija: 534210
+------------------------------------------------------------------------------
+
+  C) POBLACION POR DEPARTAMENTO Y SEXO
+----------------------------------------------------------------
+DEPARTAMENTO                 HOMBRES       MUJERES         TOTAL
+----------------------------------------------------------------
+Beni                          251595        236665        488260
+Chuquisaca                    299161        306866        606027
+Cochabamba                    993286       1023071       2016357
+La Paz                       1504480       1526437       3030917
+Oruro                         282808        288663        571471
+Pando                          70839         63355        134194
+Potosí                       433507        427785        861292
+Santa Cruz                   1582326       1540279       3122605
+Tarija                        264496        269714        534210
+----------------------------------------------------------------
+TOTAL NACIONAL               5682498       5682835      11365333

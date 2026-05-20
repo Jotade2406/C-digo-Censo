@@ -1,0 +1,1030 @@
+NUM,DEPARTAMENTO,PROVINCIA,MUNICIPIO,GRUPO_EDAD,TOTAL,HOMBRES,MUJERES
+1,Chuquisaca,Oropeza,Sucre,0 a 14,74002,37155,36847
+2,Chuquisaca,Oropeza,Sucre,15 a 64,200749,95745,105004
+3,Chuquisaca,Oropeza,Sucre,65 o mas,21995,9222,12773
+4,Chuquisaca,Oropeza,Yotala,0 a 14,2282,1209,1073
+5,Chuquisaca,Oropeza,Yotala,15 a 64,5850,2947,2903
+6,Chuquisaca,Oropeza,Yotala,65 o mas,1124,498,626
+7,Chuquisaca,Oropeza,Poroma,0 a 14,4228,2189,2039
+8,Chuquisaca,Oropeza,Poroma,15 a 64,7754,3984,3770
+9,Chuquisaca,Oropeza,Poroma,65 o mas,1667,809,858
+10,Chuquisaca,Azurduy,Azurduy,0 a 14,2467,1280,1187
+11,Chuquisaca,Azurduy,Azurduy,15 a 64,4474,2251,2223
+12,Chuquisaca,Azurduy,Azurduy,65 o mas,962,473,489
+13,Chuquisaca,Azurduy,Tarvita,0 a 14,4822,2422,2400
+14,Chuquisaca,Azurduy,Tarvita,15 a 64,10189,4969,5220
+15,Chuquisaca,Azurduy,Tarvita,65 o mas,1801,877,924
+16,Chuquisaca,Zudáñez,Zudáñez,0 a 14,3334,1706,1628
+17,Chuquisaca,Zudáñez,Zudáñez,15 a 64,9245,4876,4369
+18,Chuquisaca,Zudáñez,Zudáñez,65 o mas,1115,561,554
+19,Chuquisaca,Zudáñez,Presto,0 a 14,3569,1849,1720
+20,Chuquisaca,Zudáñez,Presto,15 a 64,7908,4200,3708
+21,Chuquisaca,Zudáñez,Presto,65 o mas,1062,501,561
+22,Chuquisaca,Zudáñez,Mojocoya,0 a 14,2527,1258,1269
+23,Chuquisaca,Zudáñez,Mojocoya,15 a 64,5664,2836,2828
+24,Chuquisaca,Zudáñez,Mojocoya,65 o mas,864,421,443
+25,Chuquisaca,Zudáñez,Icla,0 a 14,2259,1197,1062
+26,Chuquisaca,Zudáñez,Icla,15 a 64,5891,3051,2840
+27,Chuquisaca,Zudáñez,Icla,65 o mas,1005,433,572
+28,Chuquisaca,Tomina,Padilla,0 a 14,2278,1109,1169
+29,Chuquisaca,Tomina,Padilla,15 a 64,5810,2975,2835
+30,Chuquisaca,Tomina,Padilla,65 o mas,1104,544,560
+31,Chuquisaca,Tomina,Tomina,0 a 14,2274,1168,1106
+32,Chuquisaca,Tomina,Tomina,15 a 64,5442,2754,2688
+33,Chuquisaca,Tomina,Tomina,65 o mas,793,388,405
+34,Chuquisaca,Tomina,Sopachuy,0 a 14,1832,944,888
+35,Chuquisaca,Tomina,Sopachuy,15 a 64,4307,2198,2109
+36,Chuquisaca,Tomina,Sopachuy,65 o mas,803,365,438
+37,Chuquisaca,Tomina,Alcalá,0 a 14,892,475,417
+38,Chuquisaca,Tomina,Alcalá,15 a 64,2480,1256,1224
+39,Chuquisaca,Tomina,Alcalá,65 o mas,396,186,210
+40,Chuquisaca,Tomina,El Villar,0 a 14,1460,737,723
+41,Chuquisaca,Tomina,El Villar,15 a 64,3740,1915,1825
+42,Chuquisaca,Tomina,El Villar,65 o mas,454,210,244
+43,Chuquisaca,Hernando Siles,Monteagudo,0 a 14,6509,3435,3074
+44,Chuquisaca,Hernando Siles,Monteagudo,15 a 64,15790,8126,7664
+45,Chuquisaca,Hernando Siles,Monteagudo,65 o mas,2247,1088,1159
+46,Chuquisaca,Hernando Siles,Huacareta,0 a 14,2120,1061,1059
+47,Chuquisaca,Hernando Siles,Huacareta,15 a 64,4301,2297,2004
+48,Chuquisaca,Hernando Siles,Huacareta,65 o mas,779,374,405
+49,Chuquisaca,Yamparáez,Tarabuco,0 a 14,3289,1680,1609
+50,Chuquisaca,Yamparáez,Tarabuco,15 a 64,7996,3954,4042
+51,Chuquisaca,Yamparáez,Tarabuco,65 o mas,2038,958,1080
+52,Chuquisaca,Yamparáez,Yamparáez,0 a 14,1923,1009,914
+53,Chuquisaca,Yamparáez,Yamparáez,15 a 64,5252,2668,2584
+54,Chuquisaca,Yamparáez,Yamparáez,65 o mas,1305,589,716
+55,Chuquisaca,Nor Cinti,Camargo,0 a 14,3872,2019,1853
+56,Chuquisaca,Nor Cinti,Camargo,15 a 64,9234,4569,4665
+57,Chuquisaca,Nor Cinti,Camargo,65 o mas,1607,681,926
+58,Chuquisaca,Nor Cinti,San Lucas,0 a 14,8286,4264,4022
+59,Chuquisaca,Nor Cinti,San Lucas,15 a 64,15407,7586,7821
+60,Chuquisaca,Nor Cinti,San Lucas,65 o mas,3022,1308,1714
+61,Chuquisaca,Nor Cinti,Incahuasi,0 a 14,4479,2221,2258
+62,Chuquisaca,Nor Cinti,Incahuasi,15 a 64,10721,5598,5123
+63,Chuquisaca,Nor Cinti,Incahuasi,65 o mas,1284,655,629
+64,Chuquisaca,Nor Cinti,Villa Charcas,0 a 14,4242,2156,2086
+65,Chuquisaca,Nor Cinti,Villa Charcas,15 a 64,8907,4432,4475
+66,Chuquisaca,Nor Cinti,Villa Charcas,65 o mas,1133,482,651
+67,Chuquisaca,Belisario Boeto,Villa Serrano,0 a 14,2175,1085,1090
+68,Chuquisaca,Belisario Boeto,Villa Serrano,15 a 64,5647,2949,2698
+69,Chuquisaca,Belisario Boeto,Villa Serrano,65 o mas,1285,659,626
+70,Chuquisaca,Sud Cinti,Villa Abecia,0 a 14,1278,667,611
+71,Chuquisaca,Sud Cinti,Villa Abecia,15 a 64,3582,1824,1758
+72,Chuquisaca,Sud Cinti,Villa Abecia,65 o mas,515,226,289
+73,Chuquisaca,Sud Cinti,Culpina,0 a 14,4327,2183,2144
+74,Chuquisaca,Sud Cinti,Culpina,15 a 64,8767,4331,4436
+75,Chuquisaca,Sud Cinti,Culpina,65 o mas,1754,788,966
+76,Chuquisaca,Sud Cinti,Las Carreras,0 a 14,1091,556,535
+77,Chuquisaca,Sud Cinti,Las Carreras,15 a 64,3346,1769,1577
+78,Chuquisaca,Sud Cinti,Las Carreras,65 o mas,579,251,328
+79,Chuquisaca,Luis Calvo,Villa Vaca Guzmán,0 a 14,3789,1955,1834
+80,Chuquisaca,Luis Calvo,Villa Vaca Guzmán,15 a 64,8593,4847,3746
+81,Chuquisaca,Luis Calvo,Villa Vaca Guzmán,65 o mas,900,477,423
+82,Chuquisaca,Luis Calvo,Huacaya (Autonomía Guaraní Chaqueño de Huacaya),0 a 14,825,425,400
+83,Chuquisaca,Luis Calvo,Huacaya (Autonomía Guaraní Chaqueño de Huacaya),15 a 64,1533,833,700
+84,Chuquisaca,Luis Calvo,Huacaya (Autonomía Guaraní Chaqueño de Huacaya),65 o mas,189,88,101
+85,Chuquisaca,Luis Calvo,Macharetí,0 a 14,1908,935,973
+86,Chuquisaca,Luis Calvo,Macharetí,15 a 64,4736,2656,2080
+87,Chuquisaca,Luis Calvo,Macharetí,65 o mas,591,304,287
+88,La Paz,Murillo,Nuestra Señora de La Paz,0 a 14,149011,75871,73140
+89,La Paz,Murillo,Nuestra Señora de La Paz,15 a 64,531734,257763,273971
+90,La Paz,Murillo,Nuestra Señora de La Paz,65 o mas,76686,33005,43681
+91,La Paz,Murillo,Palca,0 a 14,6247,3191,3056
+92,La Paz,Murillo,Palca,15 a 64,13554,6730,6824
+93,La Paz,Murillo,Palca,65 o mas,1928,981,947
+94,La Paz,Murillo,Mecapaca,0 a 14,4999,2533,2466
+95,La Paz,Murillo,Mecapaca,15 a 64,13113,6496,6617
+96,La Paz,Murillo,Mecapaca,65 o mas,2334,1211,1123
+97,La Paz,Murillo,Achocalla,0 a 14,12043,6131,5912
+98,La Paz,Murillo,Achocalla,15 a 64,30873,15126,15747
+99,La Paz,Murillo,Achocalla,65 o mas,3272,1612,1660
+100,La Paz,Murillo,El Alto,0 a 14,234645,119013,115632
+101,La Paz,Murillo,El Alto,15 a 64,607599,288709,318890
+102,La Paz,Murillo,El Alto,65 o mas,43581,19652,23929
+103,La Paz,Omasuyos,Achacachi,0 a 14,11077,5634,5443
+104,La Paz,Omasuyos,Achacachi,15 a 64,30201,14732,15469
+105,La Paz,Omasuyos,Achacachi,65 o mas,5979,2777,3202
+106,La Paz,Omasuyos,Villa Ancoraimes,0 a 14,4085,2055,2030
+107,La Paz,Omasuyos,Villa Ancoraimes,15 a 64,10446,5294,5152
+108,La Paz,Omasuyos,Villa Ancoraimes,65 o mas,2422,1123,1299
+109,La Paz,Omasuyos,Huarina,0 a 14,1842,931,911
+110,La Paz,Omasuyos,Huarina,15 a 64,5198,2400,2798
+111,La Paz,Omasuyos,Huarina,65 o mas,1639,745,894
+112,La Paz,Omasuyos,Santiago de Huata,0 a 14,1806,952,854
+113,La Paz,Omasuyos,Santiago de Huata,15 a 64,5642,2755,2887
+114,La Paz,Omasuyos,Santiago de Huata,65 o mas,1839,905,934
+115,La Paz,Omasuyos,Huatajata,0 a 14,1031,553,478
+116,La Paz,Omasuyos,Huatajata,15 a 64,3257,1649,1608
+117,La Paz,Omasuyos,Huatajata,65 o mas,830,402,428
+118,La Paz,Omasuyos,Chua Cocani,0 a 14,1576,809,767
+119,La Paz,Omasuyos,Chua Cocani,15 a 64,4738,2413,2325
+120,La Paz,Omasuyos,Chua Cocani,65 o mas,912,424,488
+121,La Paz,Pacajes,Corocoro,0 a 14,3438,1744,1694
+122,La Paz,Pacajes,Corocoro,15 a 64,8396,4399,3997
+123,La Paz,Pacajes,Corocoro,65 o mas,1717,822,895
+124,La Paz,Pacajes,Caquiaviri,0 a 14,4050,2094,1956
+125,La Paz,Pacajes,Caquiaviri,15 a 64,9305,4688,4617
+126,La Paz,Pacajes,Caquiaviri,65 o mas,2215,1069,1146
+127,La Paz,Pacajes,Calacoto,0 a 14,2973,1562,1411
+128,La Paz,Pacajes,Calacoto,15 a 64,7451,3838,3613
+129,La Paz,Pacajes,Calacoto,65 o mas,1795,862,933
+130,La Paz,Pacajes,Comanche,0 a 14,1401,714,687
+131,La Paz,Pacajes,Comanche,15 a 64,3152,1486,1666
+132,La Paz,Pacajes,Comanche,65 o mas,685,347,338
+133,La Paz,Pacajes,Charaña,0 a 14,983,498,485
+134,La Paz,Pacajes,Charaña,15 a 64,2795,1478,1317
+135,La Paz,Pacajes,Charaña,65 o mas,443,209,234
+136,La Paz,Pacajes,Waldo Ballivián,0 a 14,1410,736,674
+137,La Paz,Pacajes,Waldo Ballivián,15 a 64,4684,2599,2085
+138,La Paz,Pacajes,Waldo Ballivián,65 o mas,348,211,137
+139,La Paz,Pacajes,Nazacara de Pacajes,0 a 14,1142,618,524
+140,La Paz,Pacajes,Nazacara de Pacajes,15 a 64,2429,1216,1213
+141,La Paz,Pacajes,Nazacara de Pacajes,65 o mas,451,216,235
+142,La Paz,Pacajes,Santiago de Callapa,0 a 14,1740,889,851
+143,La Paz,Pacajes,Santiago de Callapa,15 a 64,4893,2570,2323
+144,La Paz,Pacajes,Santiago de Callapa,65 o mas,1404,718,686
+145,La Paz,Camacho,Puerto Acosta,0 a 14,2899,1525,1374
+146,La Paz,Camacho,Puerto Acosta,15 a 64,8806,4557,4249
+147,La Paz,Camacho,Puerto Acosta,65 o mas,2307,1074,1233
+148,La Paz,Camacho,Mocomoco,0 a 14,4026,2044,1982
+149,La Paz,Camacho,Mocomoco,15 a 64,11178,5983,5195
+150,La Paz,Camacho,Mocomoco,65 o mas,2607,1271,1336
+151,La Paz,Camacho,Puerto Mayor de Carabuco,0 a 14,3980,2114,1866
+152,La Paz,Camacho,Puerto Mayor de Carabuco,15 a 64,10763,5599,5164
+153,La Paz,Camacho,Puerto Mayor de Carabuco,65 o mas,2593,1287,1306
+154,La Paz,Camacho,Humanata,0 a 14,1343,684,659
+155,La Paz,Camacho,Humanata,15 a 64,3480,1858,1622
+156,La Paz,Camacho,Humanata,65 o mas,835,383,452
+157,La Paz,Camacho,Escoma,0 a 14,1752,893,859
+158,La Paz,Camacho,Escoma,15 a 64,5486,2794,2692
+159,La Paz,Camacho,Escoma,65 o mas,1599,774,825
+160,La Paz,Muñecas,Chuma,0 a 14,4681,2408,2273
+161,La Paz,Muñecas,Chuma,15 a 64,11235,5919,5316
+162,La Paz,Muñecas,Chuma,65 o mas,1914,944,970
+163,La Paz,Muñecas,Ayata,0 a 14,2464,1331,1133
+164,La Paz,Muñecas,Ayata,15 a 64,5737,3040,2697
+165,La Paz,Muñecas,Ayata,65 o mas,828,401,427
+166,La Paz,Muñecas,Aucapata,0 a 14,1854,950,904
+167,La Paz,Muñecas,Aucapata,15 a 64,4392,2453,1939
+168,La Paz,Muñecas,Aucapata,65 o mas,475,250,225
+169,La Paz,Larecaja,Sorata,0 a 14,8181,4259,3922
+170,La Paz,Larecaja,Sorata,15 a 64,19190,9704,9486
+171,La Paz,Larecaja,Sorata,65 o mas,2712,1328,1384
+172,La Paz,Larecaja,Guanay,0 a 14,4518,2263,2255
+173,La Paz,Larecaja,Guanay,15 a 64,10949,5975,4974
+174,La Paz,Larecaja,Guanay,65 o mas,919,520,399
+175,La Paz,Larecaja,Tacacoma,0 a 14,2731,1410,1321
+176,La Paz,Larecaja,Tacacoma,15 a 64,6460,3448,3012
+177,La Paz,Larecaja,Tacacoma,65 o mas,570,303,267
+178,La Paz,Larecaja,Quiabaya,0 a 14,1262,668,594
+179,La Paz,Larecaja,Quiabaya,15 a 64,2610,1341,1269
+180,La Paz,Larecaja,Quiabaya,65 o mas,352,172,180
+181,La Paz,Larecaja,Combaya,0 a 14,747,393,354
+182,La Paz,Larecaja,Combaya,15 a 64,2244,1179,1065
+183,La Paz,Larecaja,Combaya,65 o mas,538,280,258
+184,La Paz,Larecaja,Tipuani,0 a 14,2133,1118,1015
+185,La Paz,Larecaja,Tipuani,15 a 64,5081,2816,2265
+186,La Paz,Larecaja,Tipuani,65 o mas,502,306,196
+187,La Paz,Larecaja,Mapiri,0 a 14,6347,3239,3108
+188,La Paz,Larecaja,Mapiri,15 a 64,14755,8144,6611
+189,La Paz,Larecaja,Mapiri,65 o mas,741,415,326
+190,La Paz,Larecaja,Teoponte,0 a 14,3763,1968,1795
+191,La Paz,Larecaja,Teoponte,15 a 64,8974,4948,4026
+192,La Paz,Larecaja,Teoponte,65 o mas,642,394,248
+193,La Paz,Franz Tamayo,Apolo,0 a 14,6184,3142,3042
+194,La Paz,Franz Tamayo,Apolo,15 a 64,11464,6280,5184
+195,La Paz,Franz Tamayo,Apolo,65 o mas,1508,804,704
+196,La Paz,Franz Tamayo,Pelechuco,0 a 14,2396,1246,1150
+197,La Paz,Franz Tamayo,Pelechuco,15 a 64,6236,3809,2427
+198,La Paz,Franz Tamayo,Pelechuco,65 o mas,428,225,203
+199,La Paz,Ingavi,Viacha,0 a 14,30591,15643,14948
+200,La Paz,Ingavi,Viacha,15 a 64,74836,36764,38072
+201,La Paz,Ingavi,Viacha,65 o mas,8127,3887,4240
+202,La Paz,Ingavi,Puerto Mayor de Guaqui,0 a 14,1843,967,876
+203,La Paz,Ingavi,Puerto Mayor de Guaqui,15 a 64,5212,2629,2583
+204,La Paz,Ingavi,Puerto Mayor de Guaqui,65 o mas,1537,715,822
+205,La Paz,Ingavi,Tiahuanacu,0 a 14,3535,1796,1739
+206,La Paz,Ingavi,Tiahuanacu,15 a 64,8298,3875,4423
+207,La Paz,Ingavi,Tiahuanacu,65 o mas,1815,849,966
+208,La Paz,Ingavi,Desaguadero,0 a 14,1998,1034,964
+209,La Paz,Ingavi,Desaguadero,15 a 64,5006,2490,2516
+210,La Paz,Ingavi,Desaguadero,65 o mas,893,388,505
+211,La Paz,Ingavi,La (Marka) San Andrés de Machaca,0 a 14,1860,954,906
+212,La Paz,Ingavi,La (Marka) San Andrés de Machaca,15 a 64,4885,2475,2410
+213,La Paz,Ingavi,La (Marka) San Andrés de Machaca,65 o mas,1191,617,574
+214,La Paz,Ingavi,Jesús de Machaka,0 a 14,4423,2292,2131
+215,La Paz,Ingavi,Jesús de Machaka,15 a 64,10293,5175,5118
+216,La Paz,Ingavi,Jesús de Machaka,65 o mas,2300,1069,1231
+217,La Paz,Ingavi,Taraco,0 a 14,1637,837,800
+218,La Paz,Ingavi,Taraco,15 a 64,4619,2188,2431
+219,La Paz,Ingavi,Taraco,65 o mas,1284,601,683
+220,La Paz,Loayza,Luribay,0 a 14,2426,1220,1206
+221,La Paz,Loayza,Luribay,15 a 64,6793,3485,3308
+222,La Paz,Loayza,Luribay,65 o mas,1484,759,725
+223,La Paz,Loayza,Sapahaqui,0 a 14,3990,2043,1947
+224,La Paz,Loayza,Sapahaqui,15 a 64,10510,5261,5249
+225,La Paz,Loayza,Sapahaqui,65 o mas,1997,1018,979
+226,La Paz,Loayza,Yaco,0 a 14,3253,1663,1590
+227,La Paz,Loayza,Yaco,15 a 64,7847,4285,3562
+228,La Paz,Loayza,Yaco,65 o mas,1196,612,584
+229,La Paz,Loayza,Malla,0 a 14,1572,874,698
+230,La Paz,Loayza,Malla,15 a 64,3369,1822,1547
+231,La Paz,Loayza,Malla,65 o mas,356,188,168
+232,La Paz,Loayza,Cairoma,0 a 14,3813,1947,1866
+233,La Paz,Loayza,Cairoma,15 a 64,8601,4517,4084
+234,La Paz,Loayza,Cairoma,65 o mas,1184,641,543
+235,La Paz,Inquisivi,Inquisivi,0 a 14,5189,2668,2521
+236,La Paz,Inquisivi,Inquisivi,15 a 64,11575,6405,5170
+237,La Paz,Inquisivi,Inquisivi,65 o mas,1915,1006,909
+238,La Paz,Inquisivi,Quime,0 a 14,2741,1426,1315
+239,La Paz,Inquisivi,Quime,15 a 64,7175,4188,2987
+240,La Paz,Inquisivi,Quime,65 o mas,971,470,501
+241,La Paz,Inquisivi,Cajuata,0 a 14,4427,2217,2210
+242,La Paz,Inquisivi,Cajuata,15 a 64,10103,5236,4867
+243,La Paz,Inquisivi,Cajuata,65 o mas,1035,563,472
+244,La Paz,Inquisivi,Colquiri,0 a 14,6892,3539,3353
+245,La Paz,Inquisivi,Colquiri,15 a 64,14718,7900,6818
+246,La Paz,Inquisivi,Colquiri,65 o mas,1895,947,948
+247,La Paz,Inquisivi,Ichoca,0 a 14,2624,1373,1251
+248,La Paz,Inquisivi,Ichoca,15 a 64,6065,3313,2752
+249,La Paz,Inquisivi,Ichoca,65 o mas,863,442,421
+250,La Paz,Inquisivi,Villa Libertad Licoma,0 a 14,2406,1232,1174
+251,La Paz,Inquisivi,Villa Libertad Licoma,15 a 64,4954,2439,2515
+252,La Paz,Inquisivi,Villa Libertad Licoma,65 o mas,517,286,231
+253,La Paz,Sur Yungas,Chulumani,0 a 14,4821,2503,2318
+254,La Paz,Sur Yungas,Chulumani,15 a 64,11989,5802,6187
+255,La Paz,Sur Yungas,Chulumani,65 o mas,1493,818,675
+256,La Paz,Sur Yungas,Irupana,0 a 14,5997,3089,2908
+257,La Paz,Sur Yungas,Irupana,15 a 64,15625,8795,6830
+258,La Paz,Sur Yungas,Irupana,65 o mas,1657,919,738
+259,La Paz,Sur Yungas,Yanacachi,0 a 14,1848,904,944
+260,La Paz,Sur Yungas,Yanacachi,15 a 64,5077,2667,2410
+261,La Paz,Sur Yungas,Yanacachi,65 o mas,690,363,327
+262,La Paz,Sur Yungas,Palos Blancos,0 a 14,7880,4012,3868
+263,La Paz,Sur Yungas,Palos Blancos,15 a 64,17679,9417,8262
+264,La Paz,Sur Yungas,Palos Blancos,65 o mas,1578,912,666
+265,La Paz,Sur Yungas,La Asunta,0 a 14,14327,7484,6843
+266,La Paz,Sur Yungas,La Asunta,15 a 64,29770,15560,14210
+267,La Paz,Sur Yungas,La Asunta,65 o mas,1490,862,628
+268,La Paz,Los Andes,Pucarani,0 a 14,13397,6835,6562
+269,La Paz,Los Andes,Pucarani,15 a 64,31775,15254,16521
+270,La Paz,Los Andes,Pucarani,65 o mas,4678,2250,2428
+271,La Paz,Los Andes,Laja,0 a 14,10458,5372,5086
+272,La Paz,Los Andes,Laja,15 a 64,24716,11902,12814
+273,La Paz,Los Andes,Laja,65 o mas,3478,1665,1813
+274,La Paz,Los Andes,Batallas,0 a 14,5062,2519,2543
+275,La Paz,Los Andes,Batallas,15 a 64,12784,6006,6778
+276,La Paz,Los Andes,Batallas,65 o mas,2761,1337,1424
+277,La Paz,Los Andes,Puerto Pérez,0 a 14,1669,790,879
+278,La Paz,Los Andes,Puerto Pérez,15 a 64,5013,2468,2545
+279,La Paz,Los Andes,Puerto Pérez,65 o mas,1218,600,618
+280,La Paz,Aroma,Sicasica,0 a 14,8994,4694,4300
+281,La Paz,Aroma,Sicasica,15 a 64,21417,10987,10430
+282,La Paz,Aroma,Sicasica,65 o mas,3474,1736,1738
+283,La Paz,Aroma,Umala,0 a 14,2083,1081,1002
+284,La Paz,Aroma,Umala,15 a 64,5513,2817,2696
+285,La Paz,Aroma,Umala,65 o mas,1506,736,770
+286,La Paz,Aroma,Ayo Ayo,0 a 14,2924,1545,1379
+287,La Paz,Aroma,Ayo Ayo,15 a 64,7040,3591,3449
+288,La Paz,Aroma,Ayo Ayo,65 o mas,1294,642,652
+289,La Paz,Aroma,Calamarca,0 a 14,4016,2049,1967
+290,La Paz,Aroma,Calamarca,15 a 64,9662,4866,4796
+291,La Paz,Aroma,Calamarca,65 o mas,1649,829,820
+292,La Paz,Aroma,Patacamaya,0 a 14,7142,3631,3511
+293,La Paz,Aroma,Patacamaya,15 a 64,15704,7809,7895
+294,La Paz,Aroma,Patacamaya,65 o mas,2302,1124,1178
+295,La Paz,Aroma,Colquencha,0 a 14,3580,1858,1722
+296,La Paz,Aroma,Colquencha,15 a 64,7839,3910,3929
+297,La Paz,Aroma,Colquencha,65 o mas,1071,544,527
+298,La Paz,Aroma,Collana,0 a 14,1304,690,614
+299,La Paz,Aroma,Collana,15 a 64,3641,1755,1886
+300,La Paz,Aroma,Collana,65 o mas,581,284,297
+301,La Paz,Nor Yungas,Coroico,0 a 14,6827,3567,3260
+302,La Paz,Nor Yungas,Coroico,15 a 64,18569,9477,9092
+303,La Paz,Nor Yungas,Coroico,65 o mas,2315,1227,1088
+304,La Paz,Nor Yungas,Coripata,0 a 14,5979,3135,2844
+305,La Paz,Nor Yungas,Coripata,15 a 64,15813,8029,7784
+306,La Paz,Nor Yungas,Coripata,65 o mas,1738,908,830
+307,La Paz,Abel Iturralde,Ixiamas,0 a 14,4139,2150,1989
+308,La Paz,Abel Iturralde,Ixiamas,15 a 64,7840,4558,3282
+309,La Paz,Abel Iturralde,Ixiamas,65 o mas,616,382,234
+310,La Paz,Abel Iturralde,San Buenaventura,0 a 14,3363,1702,1661
+311,La Paz,Abel Iturralde,San Buenaventura,15 a 64,6118,3203,2915
+312,La Paz,Abel Iturralde,San Buenaventura,65 o mas,624,330,294
+313,La Paz,Bautista Saavedra,Charazani,0 a 14,4739,2484,2255
+314,La Paz,Bautista Saavedra,Charazani,15 a 64,9716,5187,4529
+315,La Paz,Bautista Saavedra,Charazani,65 o mas,1308,667,641
+316,La Paz,Bautista Saavedra,Curva,0 a 14,2175,1179,996
+317,La Paz,Bautista Saavedra,Curva,15 a 64,4013,2177,1836
+318,La Paz,Bautista Saavedra,Curva,65 o mas,423,197,226
+319,La Paz,Manco Kapac,Copacabana,0 a 14,3827,1936,1891
+320,La Paz,Manco Kapac,Copacabana,15 a 64,11242,5457,5785
+321,La Paz,Manco Kapac,Copacabana,65 o mas,2394,1088,1306
+322,La Paz,Manco Kapac,San Pedro de Tiquina,0 a 14,1816,933,883
+323,La Paz,Manco Kapac,San Pedro de Tiquina,15 a 64,5726,2910,2816
+324,La Paz,Manco Kapac,San Pedro de Tiquina,65 o mas,1622,782,840
+325,La Paz,Manco Kapac,Tito Yupanqui,0 a 14,1257,653,604
+326,La Paz,Manco Kapac,Tito Yupanqui,15 a 64,5518,2985,2533
+327,La Paz,Manco Kapac,Tito Yupanqui,65 o mas,750,348,402
+328,La Paz,Gualberto Villarroel,San Pedro de Curahuara,0 a 14,2092,1113,979
+329,La Paz,Gualberto Villarroel,San Pedro de Curahuara,15 a 64,5747,3062,2685
+330,La Paz,Gualberto Villarroel,San Pedro de Curahuara,65 o mas,1378,721,657
+331,La Paz,Gualberto Villarroel,Papel Pampa,0 a 14,1452,759,693
+332,La Paz,Gualberto Villarroel,Papel Pampa,15 a 64,4177,2244,1933
+333,La Paz,Gualberto Villarroel,Papel Pampa,65 o mas,1020,555,465
+334,La Paz,Gualberto Villarroel,Chacarilla,0 a 14,533,301,232
+335,La Paz,Gualberto Villarroel,Chacarilla,15 a 64,1234,652,582
+336,La Paz,Gualberto Villarroel,Chacarilla,65 o mas,285,137,148
+337,La Paz,General José Manuel Pando,Santiago de Machaca,0 a 14,1469,747,722
+338,La Paz,General José Manuel Pando,Santiago de Machaca,15 a 64,4247,2129,2118
+339,La Paz,General José Manuel Pando,Santiago de Machaca,65 o mas,1089,532,557
+340,La Paz,General José Manuel Pando,Catacora,0 a 14,1492,787,705
+341,La Paz,General José Manuel Pando,Catacora,15 a 64,3537,1824,1713
+342,La Paz,General José Manuel Pando,Catacora,65 o mas,322,163,159
+343,La Paz,Caranavi,Caranavi,0 a 14,16362,8331,8031
+344,La Paz,Caranavi,Caranavi,15 a 64,39680,20652,19028
+345,La Paz,Caranavi,Caranavi,65 o mas,3634,2065,1569
+346,La Paz,Caranavi,Alto Beni,0 a 14,2950,1493,1457
+347,La Paz,Caranavi,Alto Beni,15 a 64,6878,3800,3078
+348,La Paz,Caranavi,Alto Beni,65 o mas,757,456,301
+349,Cochabamba,Cercado,Cochabamba,0 a 14,157899,80418,77481
+350,Cochabamba,Cercado,Cochabamba,15 a 64,449257,214484,234773
+351,Cochabamba,Cercado,Cochabamba,65 o mas,58349,24471,33878
+352,Cochabamba,Campero,Aiquile,0 a 14,6464,3300,3164
+353,Cochabamba,Campero,Aiquile,15 a 64,14133,7023,7110
+354,Cochabamba,Campero,Aiquile,65 o mas,2526,1190,1336
+355,Cochabamba,Campero,Pasorapa,0 a 14,1456,768,688
+356,Cochabamba,Campero,Pasorapa,15 a 64,4436,2439,1997
+357,Cochabamba,Campero,Pasorapa,65 o mas,583,297,286
+358,Cochabamba,Campero,Omereque,0 a 14,1813,936,877
+359,Cochabamba,Campero,Omereque,15 a 64,4452,2276,2176
+360,Cochabamba,Campero,Omereque,65 o mas,435,210,225
+361,Cochabamba,Ayopaya,Ayopaya,0 a 14,6524,3337,3187
+362,Cochabamba,Ayopaya,Ayopaya,15 a 64,12708,6946,5762
+363,Cochabamba,Ayopaya,Ayopaya,65 o mas,2583,1268,1315
+364,Cochabamba,Ayopaya,Morochata,0 a 14,4188,2172,2016
+365,Cochabamba,Ayopaya,Morochata,15 a 64,8842,4559,4283
+366,Cochabamba,Ayopaya,Morochata,65 o mas,1690,821,869
+367,Cochabamba,Ayopaya,Cocapata,0 a 14,6185,3196,2989
+368,Cochabamba,Ayopaya,Cocapata,15 a 64,12088,6818,5270
+369,Cochabamba,Ayopaya,Cocapata,65 o mas,1335,657,678
+370,Cochabamba,Esteban Arze,Tarata,0 a 14,2819,1406,1413
+371,Cochabamba,Esteban Arze,Tarata,15 a 64,7167,3648,3519
+372,Cochabamba,Esteban Arze,Tarata,65 o mas,1287,563,724
+373,Cochabamba,Esteban Arze,Anzaldo,0 a 14,1899,914,985
+374,Cochabamba,Esteban Arze,Anzaldo,15 a 64,4337,2191,2146
+375,Cochabamba,Esteban Arze,Anzaldo,65 o mas,1099,498,601
+376,Cochabamba,Esteban Arze,Arbieto,0 a 14,8857,4501,4356
+377,Cochabamba,Esteban Arze,Arbieto,15 a 64,18367,8724,9643
+378,Cochabamba,Esteban Arze,Arbieto,65 o mas,2151,962,1189
+379,Cochabamba,Esteban Arze,Sacabamba,0 a 14,1259,653,606
+380,Cochabamba,Esteban Arze,Sacabamba,15 a 64,3144,1614,1530
+381,Cochabamba,Esteban Arze,Sacabamba,65 o mas,584,249,335
+382,Cochabamba,Arani,Arani,0 a 14,2678,1352,1326
+383,Cochabamba,Arani,Arani,15 a 64,6949,3446,3503
+384,Cochabamba,Arani,Arani,65 o mas,1556,594,962
+385,Cochabamba,Arani,Vacas,0 a 14,2027,1044,983
+386,Cochabamba,Arani,Vacas,15 a 64,4889,2418,2471
+387,Cochabamba,Arani,Vacas,65 o mas,1493,652,841
+388,Cochabamba,Arque,Arque,0 a 14,3669,1958,1711
+389,Cochabamba,Arque,Arque,15 a 64,5976,3160,2816
+390,Cochabamba,Arque,Arque,65 o mas,987,441,546
+391,Cochabamba,Arque,Tacopaya,0 a 14,3025,1550,1475
+392,Cochabamba,Arque,Tacopaya,15 a 64,6420,3555,2865
+393,Cochabamba,Arque,Tacopaya,65 o mas,1305,621,684
+394,Cochabamba,Capinota,Capinota,0 a 14,5540,2742,2798
+395,Cochabamba,Capinota,Capinota,15 a 64,11864,5730,6134
+396,Cochabamba,Capinota,Capinota,65 o mas,2023,893,1130
+397,Cochabamba,Capinota,Santiváñez,0 a 14,1972,992,980
+398,Cochabamba,Capinota,Santiváñez,15 a 64,4836,2485,2351
+399,Cochabamba,Capinota,Santiváñez,65 o mas,1132,489,643
+400,Cochabamba,Capinota,Sicaya,0 a 14,1212,637,575
+401,Cochabamba,Capinota,Sicaya,15 a 64,2429,1276,1153
+402,Cochabamba,Capinota,Sicaya,65 o mas,339,158,181
+403,Cochabamba,Germán Jordán,Cliza,0 a 14,5369,2877,2492
+404,Cochabamba,Germán Jordán,Cliza,15 a 64,13157,6420,6737
+405,Cochabamba,Germán Jordán,Cliza,65 o mas,2629,1076,1553
+406,Cochabamba,Germán Jordán,Toco,0 a 14,1746,903,843
+407,Cochabamba,Germán Jordán,Toco,15 a 64,4560,2373,2187
+408,Cochabamba,Germán Jordán,Toco,65 o mas,1076,464,612
+409,Cochabamba,Germán Jordán,Tolata,0 a 14,1954,984,970
+410,Cochabamba,Germán Jordán,Tolata,15 a 64,5965,3273,2692
+411,Cochabamba,Germán Jordán,Tolata,65 o mas,768,341,427
+412,Cochabamba,Quillacollo,Quillacollo,0 a 14,44333,22522,21811
+413,Cochabamba,Quillacollo,Quillacollo,15 a 64,109519,52201,57318
+414,Cochabamba,Quillacollo,Quillacollo,65 o mas,12889,5660,7229
+415,Cochabamba,Quillacollo,Sipesipe,0 a 14,17367,8875,8492
+416,Cochabamba,Quillacollo,Sipesipe,15 a 64,34338,15972,18366
+417,Cochabamba,Quillacollo,Sipesipe,65 o mas,4203,1840,2363
+418,Cochabamba,Quillacollo,Tiquipaya,0 a 14,15990,8104,7886
+419,Cochabamba,Quillacollo,Tiquipaya,15 a 64,41339,19697,21642
+420,Cochabamba,Quillacollo,Tiquipaya,65 o mas,4511,2004,2507
+421,Cochabamba,Quillacollo,Vinto,0 a 14,16193,8284,7909
+422,Cochabamba,Quillacollo,Vinto,15 a 64,36188,17063,19125
+423,Cochabamba,Quillacollo,Vinto,65 o mas,3683,1600,2083
+424,Cochabamba,Quillacollo,Colcapirhua,0 a 14,16230,8315,7915
+425,Cochabamba,Quillacollo,Colcapirhua,15 a 64,45113,21670,23443
+426,Cochabamba,Quillacollo,Colcapirhua,65 o mas,5162,2219,2943
+427,Cochabamba,Chapare,Sacaba,0 a 14,56502,28636,27866
+428,Cochabamba,Chapare,Sacaba,15 a 64,146712,70691,76021
+429,Cochabamba,Chapare,Sacaba,65 o mas,15878,6872,9006
+430,Cochabamba,Chapare,Colomi,0 a 14,6313,3269,3044
+431,Cochabamba,Chapare,Colomi,15 a 64,13887,7123,6764
+432,Cochabamba,Chapare,Colomi,65 o mas,1646,748,898
+433,Cochabamba,Chapare,Villa Tunari,0 a 14,27998,14312,13686
+434,Cochabamba,Chapare,Villa Tunari,15 a 64,62068,33932,28136
+435,Cochabamba,Chapare,Villa Tunari,65 o mas,3681,2118,1563
+436,Cochabamba,Tapacarí,Tapacarí,0 a 14,7590,3905,3685
+437,Cochabamba,Tapacarí,Tapacarí,15 a 64,14615,7816,6799
+438,Cochabamba,Tapacarí,Tapacarí,65 o mas,2461,1179,1282
+439,Cochabamba,Carrasco,Totora,0 a 14,4622,2409,2213
+440,Cochabamba,Carrasco,Totora,15 a 64,9122,4914,4208
+441,Cochabamba,Carrasco,Totora,65 o mas,1077,500,577
+442,Cochabamba,Carrasco,Pojo,0 a 14,3779,1891,1888
+443,Cochabamba,Carrasco,Pojo,15 a 64,7367,3916,3451
+444,Cochabamba,Carrasco,Pojo,65 o mas,719,352,367
+445,Cochabamba,Carrasco,Pocona,0 a 14,3244,1674,1570
+446,Cochabamba,Carrasco,Pocona,15 a 64,7563,3884,3679
+447,Cochabamba,Carrasco,Pocona,65 o mas,1451,641,810
+448,Cochabamba,Carrasco,Chimoré,0 a 14,8206,4211,3995
+449,Cochabamba,Carrasco,Chimoré,15 a 64,18273,9856,8417
+450,Cochabamba,Carrasco,Chimoré,65 o mas,1042,570,472
+451,Cochabamba,Carrasco,Puerto Villarroel,0 a 14,19848,10129,9719
+452,Cochabamba,Carrasco,Puerto Villarroel,15 a 64,42252,22062,20190
+453,Cochabamba,Carrasco,Puerto Villarroel,65 o mas,2495,1347,1148
+454,Cochabamba,Carrasco,Entre Ríos,0 a 14,14013,7125,6888
+455,Cochabamba,Carrasco,Entre Ríos,15 a 64,30201,15723,14478
+456,Cochabamba,Carrasco,Entre Ríos,65 o mas,1566,833,733
+457,Cochabamba,Mizque,Mizque,0 a 14,6097,3077,3020
+458,Cochabamba,Mizque,Mizque,15 a 64,11976,6042,5934
+459,Cochabamba,Mizque,Mizque,65 o mas,1823,833,990
+460,Cochabamba,Mizque,Vila Vila,0 a 14,1908,944,964
+461,Cochabamba,Mizque,Vila Vila,15 a 64,2899,1506,1393
+462,Cochabamba,Mizque,Vila Vila,65 o mas,437,193,244
+463,Cochabamba,Mizque,Alalay,0 a 14,943,494,449
+464,Cochabamba,Mizque,Alalay,15 a 64,2216,1214,1002
+465,Cochabamba,Mizque,Alalay,65 o mas,353,152,201
+466,Cochabamba,Mizque,TIOC-Raqaypampa,0 a 14,2722,1402,1320
+467,Cochabamba,Mizque,TIOC-Raqaypampa,15 a 64,4716,2451,2265
+468,Cochabamba,Mizque,TIOC-Raqaypampa,65 o mas,618,275,343
+469,Cochabamba,Punata,Punata,0 a 14,8921,4544,4377
+470,Cochabamba,Punata,Punata,15 a 64,22288,10357,11931
+471,Cochabamba,Punata,Punata,65 o mas,4039,1627,2412
+472,Cochabamba,Punata,Villa Rivero,0 a 14,2230,1129,1101
+473,Cochabamba,Punata,Villa Rivero,15 a 64,5413,2646,2767
+474,Cochabamba,Punata,Villa Rivero,65 o mas,956,422,534
+475,Cochabamba,Punata,San Benito,0 a 14,3313,1737,1576
+476,Cochabamba,Punata,San Benito,15 a 64,8222,3985,4237
+477,Cochabamba,Punata,San Benito,65 o mas,1519,648,871
+478,Cochabamba,Punata,Tacachi,0 a 14,313,168,145
+479,Cochabamba,Punata,Tacachi,15 a 64,797,408,389
+480,Cochabamba,Punata,Tacachi,65 o mas,177,69,108
+481,Cochabamba,Punata,Villa Gualberto Villarroel,0 a 14,920,481,439
+482,Cochabamba,Punata,Villa Gualberto Villarroel,15 a 64,2563,1266,1297
+483,Cochabamba,Punata,Villa Gualberto Villarroel,65 o mas,339,154,185
+484,Cochabamba,Bolívar,Bolívar,0 a 14,2472,1346,1126
+485,Cochabamba,Bolívar,Bolívar,15 a 64,5018,2854,2164
+486,Cochabamba,Bolívar,Bolívar,65 o mas,792,385,407
+487,Cochabamba,Tiraque,Tiraque,0 a 14,5081,2612,2469
+488,Cochabamba,Tiraque,Tiraque,15 a 64,11352,5689,5663
+489,Cochabamba,Tiraque,Tiraque,65 o mas,2042,899,1143
+490,Cochabamba,Tiraque,Shinahota,0 a 14,8145,4204,3941
+491,Cochabamba,Tiraque,Shinahota,15 a 64,18035,9509,8526
+492,Cochabamba,Tiraque,Shinahota,65 o mas,992,487,505
+493,Oruro,Cercado,Oruro,0 a 14,78675,39559,39116
+494,Oruro,Cercado,Oruro,15 a 64,199938,94383,105555
+495,Oruro,Cercado,Oruro,65 o mas,19737,8318,11419
+496,Oruro,Cercado,Caracollo,0 a 14,6088,3153,2935
+497,Oruro,Cercado,Caracollo,15 a 64,14606,7313,7293
+498,Oruro,Cercado,Caracollo,65 o mas,2156,998,1158
+499,Oruro,Cercado,El Choro,0 a 14,2650,1427,1223
+500,Oruro,Cercado,El Choro,15 a 64,6423,3263,3160
+501,Oruro,Cercado,El Choro,65 o mas,924,428,496
+502,Oruro,Cercado,Paria,0 a 14,4361,2230,2131
+503,Oruro,Cercado,Paria,15 a 64,10059,5177,4882
+504,Oruro,Cercado,Paria,65 o mas,1344,650,694
+505,Oruro,Abaroa,Challapata,0 a 14,10590,5495,5095
+506,Oruro,Abaroa,Challapata,15 a 64,21863,11526,10337
+507,Oruro,Abaroa,Challapata,65 o mas,2974,1396,1578
+508,Oruro,Abaroa,Santuario de Quillacas,0 a 14,1241,634,607
+509,Oruro,Abaroa,Santuario de Quillacas,15 a 64,3336,1751,1585
+510,Oruro,Abaroa,Santuario de Quillacas,65 o mas,584,280,304
+511,Oruro,Carangas,Corque,0 a 14,4197,2209,1988
+512,Oruro,Carangas,Corque,15 a 64,10302,5195,5107
+513,Oruro,Carangas,Corque,65 o mas,1602,766,836
+514,Oruro,Carangas,Choquecota,0 a 14,648,342,306
+515,Oruro,Carangas,Choquecota,15 a 64,1613,838,775
+516,Oruro,Carangas,Choquecota,65 o mas,243,115,128
+517,Oruro,Sajama,Curahuara de Carangas,0 a 14,1468,745,723
+518,Oruro,Sajama,Curahuara de Carangas,15 a 64,4589,2442,2147
+519,Oruro,Sajama,Curahuara de Carangas,65 o mas,626,285,341
+520,Oruro,Sajama,Turco,0 a 14,1379,717,662
+521,Oruro,Sajama,Turco,15 a 64,3715,1973,1742
+522,Oruro,Sajama,Turco,65 o mas,709,338,371
+523,Oruro,Litoral,Huachacalla,0 a 14,986,504,482
+524,Oruro,Litoral,Huachacalla,15 a 64,2733,1443,1290
+525,Oruro,Litoral,Huachacalla,65 o mas,292,127,165
+526,Oruro,Litoral,Escara,0 a 14,1175,665,510
+527,Oruro,Litoral,Escara,15 a 64,2741,1416,1325
+528,Oruro,Litoral,Escara,65 o mas,315,153,162
+529,Oruro,Litoral,Cruz de Machacamarca,0 a 14,421,233,188
+530,Oruro,Litoral,Cruz de Machacamarca,15 a 64,1017,508,509
+531,Oruro,Litoral,Cruz de Machacamarca,65 o mas,79,37,42
+532,Oruro,Litoral,Yunguyo del Litoral,0 a 14,257,127,130
+533,Oruro,Litoral,Yunguyo del Litoral,15 a 64,571,293,278
+534,Oruro,Litoral,Yunguyo del Litoral,65 o mas,47,24,23
+535,Oruro,Litoral,Esmeralda,0 a 14,1113,566,547
+536,Oruro,Litoral,Esmeralda,15 a 64,2559,1255,1304
+537,Oruro,Litoral,Esmeralda,65 o mas,210,90,120
+538,Oruro,Poopó,Poopó,0 a 14,2398,1203,1195
+539,Oruro,Poopó,Poopó,15 a 64,5816,3069,2747
+540,Oruro,Poopó,Poopó,65 o mas,975,454,521
+541,Oruro,Poopó,Pazña,0 a 14,1044,532,512
+542,Oruro,Poopó,Pazña,15 a 64,2605,1360,1245
+543,Oruro,Poopó,Pazña,65 o mas,602,285,317
+544,Oruro,Poopó,Antequera,0 a 14,930,472,458
+545,Oruro,Poopó,Antequera,15 a 64,2428,1276,1152
+546,Oruro,Poopó,Antequera,65 o mas,308,150,158
+547,Oruro,Pantaleón Dalence,Huanuni,0 a 14,5388,2705,2683
+548,Oruro,Pantaleón Dalence,Huanuni,15 a 64,13617,7057,6560
+549,Oruro,Pantaleón Dalence,Huanuni,65 o mas,1113,470,643
+550,Oruro,Pantaleón Dalence,Machacamarca,0 a 14,1578,805,773
+551,Oruro,Pantaleón Dalence,Machacamarca,15 a 64,3797,1909,1888
+552,Oruro,Pantaleón Dalence,Machacamarca,65 o mas,745,355,390
+553,Oruro,Ladislao Cabrera,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),0 a 14,4408,2278,2130
+554,Oruro,Ladislao Cabrera,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),15 a 64,9831,5085,4746
+555,Oruro,Ladislao Cabrera,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),65 o mas,1695,799,896
+556,Oruro,Ladislao Cabrera,Pampa Aullagas,0 a 14,862,469,393
+557,Oruro,Ladislao Cabrera,Pampa Aullagas,15 a 64,1933,1012,921
+558,Oruro,Ladislao Cabrera,Pampa Aullagas,65 o mas,402,180,222
+559,Oruro,Sabaya,Sabaya,0 a 14,4180,2199,1981
+560,Oruro,Sabaya,Sabaya,15 a 64,10602,5431,5171
+561,Oruro,Sabaya,Sabaya,65 o mas,722,358,364
+562,Oruro,Sabaya,Coipasa,0 a 14,503,276,227
+563,Oruro,Sabaya,Coipasa,15 a 64,824,419,405
+564,Oruro,Sabaya,Coipasa,65 o mas,79,44,35
+565,Oruro,Sabaya,Uru Chipaya (Nación Originaria Uru Chipaya),0 a 14,729,377,352
+566,Oruro,Sabaya,Uru Chipaya (Nación Originaria Uru Chipaya),15 a 64,1496,738,758
+567,Oruro,Sabaya,Uru Chipaya (Nación Originaria Uru Chipaya),65 o mas,130,68,62
+568,Oruro,Saucarí,Toledo,0 a 14,2656,1369,1287
+569,Oruro,Saucarí,Toledo,15 a 64,8239,4259,3980
+570,Oruro,Saucarí,Toledo,65 o mas,1307,608,699
+571,Oruro,Tomás Barrón,Eucaliptus,0 a 14,1440,769,671
+572,Oruro,Tomás Barrón,Eucaliptus,15 a 64,3343,1736,1607
+573,Oruro,Tomás Barrón,Eucaliptus,65 o mas,552,257,295
+574,Oruro,Sur Carangas,Andamarca,0 a 14,1401,728,673
+575,Oruro,Sur Carangas,Andamarca,15 a 64,3979,2088,1891
+576,Oruro,Sur Carangas,Andamarca,65 o mas,931,466,465
+577,Oruro,Sur Carangas,Belén de Andamarca,0 a 14,748,412,336
+578,Oruro,Sur Carangas,Belén de Andamarca,15 a 64,1955,1000,955
+579,Oruro,Sur Carangas,Belén de Andamarca,65 o mas,358,157,201
+580,Oruro,San Pedro de Totora,Totora,0 a 14,1644,867,777
+581,Oruro,San Pedro de Totora,Totora,15 a 64,4229,2252,1977
+582,Oruro,San Pedro de Totora,Totora,65 o mas,764,383,381
+583,Oruro,Sebastián Pagador,Santiago de Huari,0 a 14,3552,1829,1723
+584,Oruro,Sebastián Pagador,Santiago de Huari,15 a 64,8480,4702,3778
+585,Oruro,Sebastián Pagador,Santiago de Huari,65 o mas,1470,718,752
+586,Oruro,Mejillones,La Rivera,0 a 14,374,172,202
+587,Oruro,Mejillones,La Rivera,15 a 64,828,417,411
+588,Oruro,Mejillones,La Rivera,65 o mas,60,27,33
+589,Oruro,Mejillones,Todos Santos,0 a 14,336,173,163
+590,Oruro,Mejillones,Todos Santos,15 a 64,755,409,346
+591,Oruro,Mejillones,Todos Santos,65 o mas,49,25,24
+592,Oruro,Mejillones,Carangas,0 a 14,322,178,144
+593,Oruro,Mejillones,Carangas,15 a 64,743,369,374
+594,Oruro,Mejillones,Carangas,65 o mas,64,28,36
+595,Oruro,Nor Carangas,Santiago de Huayllamarca,0 a 14,1170,623,547
+596,Oruro,Nor Carangas,Santiago de Huayllamarca,15 a 64,3735,1993,1742
+597,Oruro,Nor Carangas,Santiago de Huayllamarca,65 o mas,1091,572,519
+598,Potosí,Tomás Frías,Potosí,0 a 14,62957,31597,31360
+599,Potosí,Tomás Frías,Potosí,15 a 64,143633,68162,75471
+600,Potosí,Tomás Frías,Potosí,65 o mas,12112,4780,7332
+601,Potosí,Tomás Frías,Tinguipaya,0 a 14,10160,5573,4587
+602,Potosí,Tomás Frías,Tinguipaya,15 a 64,16373,9587,6786
+603,Potosí,Tomás Frías,Tinguipaya,65 o mas,2409,1056,1353
+604,Potosí,Tomás Frías,Yocalla,0 a 14,3086,1624,1462
+605,Potosí,Tomás Frías,Yocalla,15 a 64,7641,3962,3679
+606,Potosí,Tomás Frías,Yocalla,65 o mas,1526,690,836
+607,Potosí,Tomás Frías,Urmiri,0 a 14,760,437,323
+608,Potosí,Tomás Frías,Urmiri,15 a 64,2024,1240,784
+609,Potosí,Tomás Frías,Urmiri,65 o mas,337,175,162
+610,Potosí,Rafael Bustillo,Uncía,0 a 14,6628,3431,3197
+611,Potosí,Rafael Bustillo,Uncía,15 a 64,14257,7443,6814
+612,Potosí,Rafael Bustillo,Uncía,65 o mas,1883,798,1085
+613,Potosí,Rafael Bustillo,Chayanta,0 a 14,4554,2317,2237
+614,Potosí,Rafael Bustillo,Chayanta,15 a 64,9808,5305,4503
+615,Potosí,Rafael Bustillo,Chayanta,65 o mas,1659,712,947
+616,Potosí,Rafael Bustillo,Llallagua,0 a 14,11467,5821,5646
+617,Potosí,Rafael Bustillo,Llallagua,15 a 64,27609,12891,14718
+618,Potosí,Rafael Bustillo,Llallagua,65 o mas,2610,1037,1573
+619,Potosí,Rafael Bustillo,Chuquihuta Ayllu Jucumani,0 a 14,2671,1411,1260
+620,Potosí,Rafael Bustillo,Chuquihuta Ayllu Jucumani,15 a 64,4936,2801,2135
+621,Potosí,Rafael Bustillo,Chuquihuta Ayllu Jucumani,65 o mas,613,277,336
+622,Potosí,Cornelio Saavedra,Betanzos,0 a 14,8886,4509,4377
+623,Potosí,Cornelio Saavedra,Betanzos,15 a 64,19027,9629,9398
+624,Potosí,Cornelio Saavedra,Betanzos,65 o mas,3991,1815,2176
+625,Potosí,Cornelio Saavedra,Chaquí,0 a 14,2318,1180,1138
+626,Potosí,Cornelio Saavedra,Chaquí,15 a 64,5481,2773,2708
+627,Potosí,Cornelio Saavedra,Chaquí,65 o mas,1486,632,854
+628,Potosí,Cornelio Saavedra,Tacobamba,0 a 14,4364,2334,2030
+629,Potosí,Cornelio Saavedra,Tacobamba,15 a 64,8733,4932,3801
+630,Potosí,Cornelio Saavedra,Tacobamba,65 o mas,1269,573,696
+631,Potosí,Chayanta,Colquechaca,0 a 14,5280,2741,2539
+632,Potosí,Chayanta,Colquechaca,15 a 64,9741,5769,3972
+633,Potosí,Chayanta,Colquechaca,65 o mas,1342,650,692
+634,Potosí,Chayanta,Ravelo,0 a 14,4541,2437,2104
+635,Potosí,Chayanta,Ravelo,15 a 64,9906,5297,4609
+636,Potosí,Chayanta,Ravelo,65 o mas,2462,1196,1266
+637,Potosí,Chayanta,Pocoata,0 a 14,9991,5188,4803
+638,Potosí,Chayanta,Pocoata,15 a 64,19197,10297,8900
+639,Potosí,Chayanta,Pocoata,65 o mas,3453,1492,1961
+640,Potosí,Chayanta,Ocurí,0 a 14,4297,2327,1970
+641,Potosí,Chayanta,Ocurí,15 a 64,8797,5201,3596
+642,Potosí,Chayanta,Ocurí,65 o mas,1438,722,716
+643,Potosí,Chayanta,San Pedro de Macha,0 a 14,6554,3413,3141
+644,Potosí,Chayanta,San Pedro de Macha,15 a 64,12511,7228,5283
+645,Potosí,Chayanta,San Pedro de Macha,65 o mas,1946,928,1018
+646,Potosí,Charcas,San Pedro,0 a 14,9677,5033,4644
+647,Potosí,Charcas,San Pedro,15 a 64,15759,8605,7154
+648,Potosí,Charcas,San Pedro,65 o mas,2980,1421,1559
+649,Potosí,Charcas,Toro Toro,0 a 14,3340,1752,1588
+650,Potosí,Charcas,Toro Toro,15 a 64,6078,3153,2925
+651,Potosí,Charcas,Toro Toro,65 o mas,1296,606,690
+652,Potosí,Nor Chichas,Cotagaita,0 a 14,7244,3683,3561
+653,Potosí,Nor Chichas,Cotagaita,15 a 64,18776,9452,9324
+654,Potosí,Nor Chichas,Cotagaita,65 o mas,3201,1316,1885
+655,Potosí,Nor Chichas,Vitichi,0 a 14,2266,1143,1123
+656,Potosí,Nor Chichas,Vitichi,15 a 64,6395,3126,3269
+657,Potosí,Nor Chichas,Vitichi,65 o mas,1523,617,906
+658,Potosí,Alonso de Ibáñez,Sacaca,0 a 14,5552,2926,2626
+659,Potosí,Alonso de Ibáñez,Sacaca,15 a 64,9992,5503,4489
+660,Potosí,Alonso de Ibáñez,Sacaca,65 o mas,1661,740,921
+661,Potosí,Alonso de Ibáñez,Caripuyo,0 a 14,2340,1214,1126
+662,Potosí,Alonso de Ibáñez,Caripuyo,15 a 64,5184,3027,2157
+663,Potosí,Alonso de Ibáñez,Caripuyo,65 o mas,934,415,519
+664,Potosí,Sur Chichas,Tupiza,0 a 14,12300,6252,6048
+665,Potosí,Sur Chichas,Tupiza,15 a 64,28544,13945,14599
+666,Potosí,Sur Chichas,Tupiza,65 o mas,4746,1914,2832
+667,Potosí,Sur Chichas,Atocha,0 a 14,2906,1493,1413
+668,Potosí,Sur Chichas,Atocha,15 a 64,6166,3275,2891
+669,Potosí,Sur Chichas,Atocha,65 o mas,538,228,310
+670,Potosí,Nor Lípez,"Colcha ""K""",0 a 14,3379,1721,1658
+671,Potosí,Nor Lípez,"Colcha ""K""",15 a 64,8376,4750,3626
+672,Potosí,Nor Lípez,"Colcha ""K""",65 o mas,985,452,533
+673,Potosí,Nor Lípez,San Pedro de Quemes,0 a 14,349,168,181
+674,Potosí,Nor Lípez,San Pedro de Quemes,15 a 64,1115,636,479
+675,Potosí,Nor Lípez,San Pedro de Quemes,65 o mas,157,72,85
+676,Potosí,Sur Lípez,San Pablo,0 a 14,923,472,451
+677,Potosí,Sur Lípez,San Pablo,15 a 64,1972,1055,917
+678,Potosí,Sur Lípez,San Pablo,65 o mas,255,123,132
+679,Potosí,Sur Lípez,Mojinete,0 a 14,259,126,133
+680,Potosí,Sur Lípez,Mojinete,15 a 64,678,354,324
+681,Potosí,Sur Lípez,Mojinete,65 o mas,88,36,52
+682,Potosí,Sur Lípez,San Antonio de Esmoruco,0 a 14,569,295,274
+683,Potosí,Sur Lípez,San Antonio de Esmoruco,15 a 64,1226,609,617
+684,Potosí,Sur Lípez,San Antonio de Esmoruco,65 o mas,141,64,77
+685,Potosí,José María Linares,Puna,0 a 14,3913,1939,1974
+686,Potosí,José María Linares,Puna,15 a 64,9811,4837,4974
+687,Potosí,José María Linares,Puna,65 o mas,2665,1135,1530
+688,Potosí,José María Linares,"Caiza ""D""",0 a 14,3627,1884,1743
+689,Potosí,José María Linares,"Caiza ""D""",15 a 64,7957,4002,3955
+690,Potosí,José María Linares,"Caiza ""D""",65 o mas,1415,577,838
+691,Potosí,José María Linares,Ckochas,0 a 14,4592,2381,2211
+692,Potosí,José María Linares,Ckochas,15 a 64,8401,4417,3984
+693,Potosí,José María Linares,Ckochas,65 o mas,1345,605,740
+694,Potosí,Antonio Quijarro,Uyuni,0 a 14,10235,5035,5200
+695,Potosí,Antonio Quijarro,Uyuni,15 a 64,22544,10981,11563
+696,Potosí,Antonio Quijarro,Uyuni,65 o mas,2539,1117,1422
+697,Potosí,Antonio Quijarro,Tomave,0 a 14,2058,1027,1031
+698,Potosí,Antonio Quijarro,Tomave,15 a 64,4592,2329,2263
+699,Potosí,Antonio Quijarro,Tomave,65 o mas,1195,546,649
+700,Potosí,Antonio Quijarro,Porco,0 a 14,4553,2368,2185
+701,Potosí,Antonio Quijarro,Porco,15 a 64,9589,5400,4189
+702,Potosí,Antonio Quijarro,Porco,65 o mas,512,210,302
+703,Potosí,Antonio Quijarro,TIOC-Jatun Ayllu Yura,0 a 14,1612,840,772
+704,Potosí,Antonio Quijarro,TIOC-Jatun Ayllu Yura,15 a 64,3497,1677,1820
+705,Potosí,Antonio Quijarro,TIOC-Jatun Ayllu Yura,65 o mas,710,304,406
+706,Potosí,General Bernardino Bilbao,Arampampa,0 a 14,1122,586,536
+707,Potosí,General Bernardino Bilbao,Arampampa,15 a 64,2041,1101,940
+708,Potosí,General Bernardino Bilbao,Arampampa,65 o mas,503,243,260
+709,Potosí,General Bernardino Bilbao,Acasio,0 a 14,1240,590,650
+710,Potosí,General Bernardino Bilbao,Acasio,15 a 64,2567,1286,1281
+711,Potosí,General Bernardino Bilbao,Acasio,65 o mas,664,317,347
+712,Potosí,Daniel Campos,Llica,0 a 14,1012,506,506
+713,Potosí,Daniel Campos,Llica,15 a 64,2652,1391,1261
+714,Potosí,Daniel Campos,Llica,65 o mas,523,245,278
+715,Potosí,Daniel Campos,Tahua,0 a 14,362,203,159
+716,Potosí,Daniel Campos,Tahua,15 a 64,967,499,468
+717,Potosí,Daniel Campos,Tahua,65 o mas,217,101,116
+718,Potosí,Modesto Omiste,Villazón,0 a 14,13519,6850,6669
+719,Potosí,Modesto Omiste,Villazón,15 a 64,31445,14966,16479
+720,Potosí,Modesto Omiste,Villazón,65 o mas,4376,1793,2583
+721,Potosí,Enrique Baldivieso,San Agustín,0 a 14,543,267,276
+722,Potosí,Enrique Baldivieso,San Agustín,15 a 64,1411,712,699
+723,Potosí,Enrique Baldivieso,San Agustín,65 o mas,172,78,94
+724,Tarija,Cercado,Tarija,0 a 14,56097,28451,27646
+725,Tarija,Cercado,Tarija,15 a 64,163395,79261,84134
+726,Tarija,Cercado,Tarija,65 o mas,19257,8436,10821
+727,Tarija,Arce,Padcaya,0 a 14,4143,2134,2009
+728,Tarija,Arce,Padcaya,15 a 64,11692,6089,5603
+729,Tarija,Arce,Padcaya,65 o mas,1982,950,1032
+730,Tarija,Arce,Bermejo,0 a 14,9485,4825,4660
+731,Tarija,Arce,Bermejo,15 a 64,24391,12039,12352
+732,Tarija,Arce,Bermejo,65 o mas,3094,1448,1646
+733,Tarija,Gran Chaco,Yacuiba,0 a 14,26913,13689,13224
+734,Tarija,Gran Chaco,Yacuiba,15 a 64,63961,31935,32026
+735,Tarija,Gran Chaco,Yacuiba,65 o mas,6760,3097,3663
+736,Tarija,Gran Chaco,Caraparí,0 a 14,4562,2350,2212
+737,Tarija,Gran Chaco,Caraparí,15 a 64,9832,5116,4716
+738,Tarija,Gran Chaco,Caraparí,65 o mas,1165,595,570
+739,Tarija,Gran Chaco,Villa Montes,0 a 14,13276,6678,6598
+740,Tarija,Gran Chaco,Villa Montes,15 a 64,29954,15490,14464
+741,Tarija,Gran Chaco,Villa Montes,65 o mas,2841,1389,1452
+742,Tarija,Avilez,Uriondo,0 a 14,3965,1952,2013
+743,Tarija,Avilez,Uriondo,15 a 64,10498,5188,5310
+744,Tarija,Avilez,Uriondo,65 o mas,1460,673,787
+745,Tarija,Avilez,Yunchará,0 a 14,1292,651,641
+746,Tarija,Avilez,Yunchará,15 a 64,2883,1425,1458
+747,Tarija,Avilez,Yunchará,65 o mas,579,262,317
+748,Tarija,Méndez,San Lorenzo,0 a 14,7493,3851,3642
+749,Tarija,Méndez,San Lorenzo,15 a 64,19681,9690,9991
+750,Tarija,Méndez,San Lorenzo,65 o mas,3172,1413,1759
+751,Tarija,Méndez,El Puente,0 a 14,2354,1230,1124
+752,Tarija,Méndez,El Puente,15 a 64,5970,2932,3038
+753,Tarija,Méndez,El Puente,65 o mas,1199,529,670
+754,Tarija,O'Connor,Entre Ríos,0 a 14,5830,2976,2854
+755,Tarija,O'Connor,Entre Ríos,15 a 64,13010,6731,6279
+756,Tarija,O'Connor,Entre Ríos,65 o mas,2024,1021,1003
+757,Santa Cruz,Andrés Ibáñez,Santa Cruz de la Sierra,0 a 14,415457,211779,203678
+758,Santa Cruz,Andrés Ibáñez,Santa Cruz de la Sierra,15 a 64,1100052,544185,555867
+759,Santa Cruz,Andrés Ibáñez,Santa Cruz de la Sierra,65 o mas,95473,43866,51607
+760,Santa Cruz,Andrés Ibáñez,Cotoca,0 a 14,34492,17705,16787
+761,Santa Cruz,Andrés Ibáñez,Cotoca,15 a 64,68027,34658,33369
+762,Santa Cruz,Andrés Ibáñez,Cotoca,65 o mas,4084,2116,1968
+763,Santa Cruz,Andrés Ibáñez,Porongo,0 a 14,6026,3147,2879
+764,Santa Cruz,Andrés Ibáñez,Porongo,15 a 64,15406,7914,7492
+765,Santa Cruz,Andrés Ibáñez,Porongo,65 o mas,1694,922,772
+766,Santa Cruz,Andrés Ibáñez,La Guardia,0 a 14,44271,22722,21549
+767,Santa Cruz,Andrés Ibáñez,La Guardia,15 a 64,97596,48226,49370
+768,Santa Cruz,Andrés Ibáñez,La Guardia,65 o mas,5859,2875,2984
+769,Santa Cruz,Andrés Ibáñez,El Torno,0 a 14,15954,8110,7844
+770,Santa Cruz,Andrés Ibáñez,El Torno,15 a 64,36161,18301,17860
+771,Santa Cruz,Andrés Ibáñez,El Torno,65 o mas,3582,1853,1729
+772,Santa Cruz,Warnes,Warnes,0 a 14,47868,24719,23149
+773,Santa Cruz,Warnes,Warnes,15 a 64,97324,49070,48254
+774,Santa Cruz,Warnes,Warnes,65 o mas,6056,3030,3026
+775,Santa Cruz,Warnes,Okinawa Uno,0 a 14,3366,1697,1669
+776,Santa Cruz,Warnes,Okinawa Uno,15 a 64,6585,3418,3167
+777,Santa Cruz,Warnes,Okinawa Uno,65 o mas,714,387,327
+778,Santa Cruz,Velasco,San Ignacio,0 a 14,22844,11685,11159
+779,Santa Cruz,Velasco,San Ignacio,15 a 64,41070,21782,19288
+780,Santa Cruz,Velasco,San Ignacio,65 o mas,3189,1654,1535
+781,Santa Cruz,Velasco,San Miguel,0 a 14,4680,2406,2274
+782,Santa Cruz,Velasco,San Miguel,15 a 64,9644,5301,4343
+783,Santa Cruz,Velasco,San Miguel,65 o mas,915,457,458
+784,Santa Cruz,Velasco,San Rafael,0 a 14,2668,1399,1269
+785,Santa Cruz,Velasco,San Rafael,15 a 64,5772,3292,2480
+786,Santa Cruz,Velasco,San Rafael,65 o mas,402,243,159
+787,Santa Cruz,Ichilo,Buena Vista,0 a 14,3920,2051,1869
+788,Santa Cruz,Ichilo,Buena Vista,15 a 64,8627,4699,3928
+789,Santa Cruz,Ichilo,Buena Vista,65 o mas,1104,631,473
+790,Santa Cruz,Ichilo,San Carlos,0 a 14,5755,2905,2850
+791,Santa Cruz,Ichilo,San Carlos,15 a 64,11794,6124,5670
+792,Santa Cruz,Ichilo,San Carlos,65 o mas,1393,778,615
+793,Santa Cruz,Ichilo,Yapacaní,0 a 14,16454,8446,8008
+794,Santa Cruz,Ichilo,Yapacaní,15 a 64,38464,21066,17398
+795,Santa Cruz,Ichilo,Yapacaní,65 o mas,2876,1615,1261
+796,Santa Cruz,Ichilo,San Juan,0 a 14,3105,1614,1491
+797,Santa Cruz,Ichilo,San Juan,15 a 64,6497,3534,2963
+798,Santa Cruz,Ichilo,San Juan,65 o mas,598,337,261
+799,Santa Cruz,Chiquitos,San José,0 a 14,14196,7249,6947
+800,Santa Cruz,Chiquitos,San José,15 a 64,25169,13833,11336
+801,Santa Cruz,Chiquitos,San José,65 o mas,1609,877,732
+802,Santa Cruz,Chiquitos,Pailón,0 a 14,20715,10684,10031
+803,Santa Cruz,Chiquitos,Pailón,15 a 64,32080,17075,15005
+804,Santa Cruz,Chiquitos,Pailón,65 o mas,1700,888,812
+805,Santa Cruz,Chiquitos,Roboré,0 a 14,5501,2858,2643
+806,Santa Cruz,Chiquitos,Roboré,15 a 64,11895,6474,5421
+807,Santa Cruz,Chiquitos,Roboré,65 o mas,1367,692,675
+808,Santa Cruz,Sara,Portachuelo,0 a 14,6222,3213,3009
+809,Santa Cruz,Sara,Portachuelo,15 a 64,13053,6665,6388
+810,Santa Cruz,Sara,Portachuelo,65 o mas,1468,763,705
+811,Santa Cruz,Sara,Santa Rosa,0 a 14,5228,2669,2559
+812,Santa Cruz,Sara,Santa Rosa,15 a 64,11457,6341,5116
+813,Santa Cruz,Sara,Santa Rosa,65 o mas,1314,766,548
+814,Santa Cruz,Sara,Colpa Bélgica,0 a 14,1781,908,873
+815,Santa Cruz,Sara,Colpa Bélgica,15 a 64,3856,2010,1846
+816,Santa Cruz,Sara,Colpa Bélgica,65 o mas,370,193,177
+817,Santa Cruz,Cordillera,Lagunillas,0 a 14,2005,1023,982
+818,Santa Cruz,Cordillera,Lagunillas,15 a 64,3505,1842,1663
+819,Santa Cruz,Cordillera,Lagunillas,65 o mas,436,218,218
+820,Santa Cruz,Cordillera,Charagua (Autonomía Guaraní Charagua Iyambae),0 a 14,14161,7253,6908
+821,Santa Cruz,Cordillera,Charagua (Autonomía Guaraní Charagua Iyambae),15 a 64,22514,11853,10661
+822,Santa Cruz,Cordillera,Charagua (Autonomía Guaraní Charagua Iyambae),65 o mas,1745,854,891
+823,Santa Cruz,Cordillera,Cabezas,0 a 14,11154,5665,5489
+824,Santa Cruz,Cordillera,Cabezas,15 a 64,20326,11060,9266
+825,Santa Cruz,Cordillera,Cabezas,65 o mas,1481,769,712
+826,Santa Cruz,Cordillera,Cuevo,0 a 14,1457,753,704
+827,Santa Cruz,Cordillera,Cuevo,15 a 64,3468,1926,1542
+828,Santa Cruz,Cordillera,Cuevo,65 o mas,410,180,230
+829,Santa Cruz,Cordillera,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),0 a 14,5289,2656,2633
+830,Santa Cruz,Cordillera,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),15 a 64,8267,4177,4090
+831,Santa Cruz,Cordillera,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),65 o mas,833,371,462
+832,Santa Cruz,Cordillera,Camiri,0 a 14,8738,4460,4278
+833,Santa Cruz,Cordillera,Camiri,15 a 64,20901,10115,10786
+834,Santa Cruz,Cordillera,Camiri,65 o mas,2646,1164,1482
+835,Santa Cruz,Cordillera,Boyuibe,0 a 14,1845,958,887
+836,Santa Cruz,Cordillera,Boyuibe,15 a 64,3444,1876,1568
+837,Santa Cruz,Cordillera,Boyuibe,65 o mas,323,146,177
+838,Santa Cruz,Valle Grande,Vallegrande,0 a 14,4130,2077,2053
+839,Santa Cruz,Valle Grande,Vallegrande,15 a 64,10931,5687,5244
+840,Santa Cruz,Valle Grande,Vallegrande,65 o mas,2188,1023,1165
+841,Santa Cruz,Valle Grande,Trigal,0 a 14,545,285,260
+842,Santa Cruz,Valle Grande,Trigal,15 a 64,1537,780,757
+843,Santa Cruz,Valle Grande,Trigal,65 o mas,277,132,145
+844,Santa Cruz,Valle Grande,Moromoro,0 a 14,648,324,324
+845,Santa Cruz,Valle Grande,Moromoro,15 a 64,1813,958,855
+846,Santa Cruz,Valle Grande,Moromoro,65 o mas,332,161,171
+847,Santa Cruz,Valle Grande,Postrervalle,0 a 14,411,230,181
+848,Santa Cruz,Valle Grande,Postrervalle,15 a 64,1171,639,532
+849,Santa Cruz,Valle Grande,Postrervalle,65 o mas,224,124,100
+850,Santa Cruz,Valle Grande,Pucará,0 a 14,472,245,227
+851,Santa Cruz,Valle Grande,Pucará,15 a 64,1316,734,582
+852,Santa Cruz,Valle Grande,Pucará,65 o mas,227,118,109
+853,Santa Cruz,Florida,Samaipata,0 a 14,3041,1533,1508
+854,Santa Cruz,Florida,Samaipata,15 a 64,7698,4132,3566
+855,Santa Cruz,Florida,Samaipata,65 o mas,1104,582,522
+856,Santa Cruz,Florida,Pampagrande,0 a 14,2908,1459,1449
+857,Santa Cruz,Florida,Pampagrande,15 a 64,6053,3132,2921
+858,Santa Cruz,Florida,Pampagrande,65 o mas,731,351,380
+859,Santa Cruz,Florida,Mairana,0 a 14,3823,2033,1790
+860,Santa Cruz,Florida,Mairana,15 a 64,8100,4204,3896
+861,Santa Cruz,Florida,Mairana,65 o mas,812,398,414
+862,Santa Cruz,Florida,Quirusillas,0 a 14,619,316,303
+863,Santa Cruz,Florida,Quirusillas,15 a 64,2248,1133,1115
+864,Santa Cruz,Florida,Quirusillas,65 o mas,219,111,108
+865,Santa Cruz,Obispo Santisteban,Montero,0 a 14,37185,18884,18301
+866,Santa Cruz,Obispo Santisteban,Montero,15 a 64,82857,41620,41237
+867,Santa Cruz,Obispo Santisteban,Montero,65 o mas,6844,3250,3594
+868,Santa Cruz,Obispo Santisteban,General Saavedra,0 a 14,5269,2736,2533
+869,Santa Cruz,Obispo Santisteban,General Saavedra,15 a 64,10274,5312,4962
+870,Santa Cruz,Obispo Santisteban,General Saavedra,65 o mas,1055,530,525
+871,Santa Cruz,Obispo Santisteban,Mineros,0 a 14,7494,3815,3679
+872,Santa Cruz,Obispo Santisteban,Mineros,15 a 64,14302,7258,7044
+873,Santa Cruz,Obispo Santisteban,Mineros,65 o mas,1314,695,619
+874,Santa Cruz,Obispo Santisteban,Fernández Alonso,0 a 14,3960,2086,1874
+875,Santa Cruz,Obispo Santisteban,Fernández Alonso,15 a 64,9878,5800,4078
+876,Santa Cruz,Obispo Santisteban,Fernández Alonso,65 o mas,772,397,375
+877,Santa Cruz,Obispo Santisteban,San Pedro,0 a 14,4112,2122,1990
+878,Santa Cruz,Obispo Santisteban,San Pedro,15 a 64,10295,5773,4522
+879,Santa Cruz,Obispo Santisteban,San Pedro,65 o mas,839,463,376
+880,Santa Cruz,Ñuflo de Chávez,Concepción,0 a 14,9674,5012,4662
+881,Santa Cruz,Ñuflo de Chávez,Concepción,15 a 64,19074,10523,8551
+882,Santa Cruz,Ñuflo de Chávez,Concepción,65 o mas,1370,762,608
+883,Santa Cruz,Ñuflo de Chávez,San Javier,0 a 14,4880,2461,2419
+884,Santa Cruz,Ñuflo de Chávez,San Javier,15 a 64,9259,4873,4386
+885,Santa Cruz,Ñuflo de Chávez,San Javier,65 o mas,749,399,350
+886,Santa Cruz,Ñuflo de Chávez,San Julián,0 a 14,14441,7319,7122
+887,Santa Cruz,Ñuflo de Chávez,San Julián,15 a 64,27993,14110,13883
+888,Santa Cruz,Ñuflo de Chávez,San Julián,65 o mas,2475,1405,1070
+889,Santa Cruz,Ñuflo de Chávez,San Antonio de Lomerio,0 a 14,2132,1053,1079
+890,Santa Cruz,Ñuflo de Chávez,San Antonio de Lomerio,15 a 64,3791,1993,1798
+891,Santa Cruz,Ñuflo de Chávez,San Antonio de Lomerio,65 o mas,441,225,216
+892,Santa Cruz,Ñuflo de Chávez,San Ramón,0 a 14,2655,1403,1252
+893,Santa Cruz,Ñuflo de Chávez,San Ramón,15 a 64,5456,2875,2581
+894,Santa Cruz,Ñuflo de Chávez,San Ramón,65 o mas,430,245,185
+895,Santa Cruz,Ñuflo de Chávez,Cuatro Cañadas,0 a 14,8713,4356,4357
+896,Santa Cruz,Ñuflo de Chávez,Cuatro Cañadas,15 a 64,15600,8173,7427
+897,Santa Cruz,Ñuflo de Chávez,Cuatro Cañadas,65 o mas,945,478,467
+898,Santa Cruz,Ángel Sandoval,San Matías,0 a 14,5049,2580,2469
+899,Santa Cruz,Ángel Sandoval,San Matías,15 a 64,9387,4969,4418
+900,Santa Cruz,Ángel Sandoval,San Matías,65 o mas,942,502,440
+901,Santa Cruz,Manuel María Caballero,Comarapa,0 a 14,5255,2710,2545
+902,Santa Cruz,Manuel María Caballero,Comarapa,15 a 64,10640,5476,5164
+903,Santa Cruz,Manuel María Caballero,Comarapa,65 o mas,1300,627,673
+904,Santa Cruz,Manuel María Caballero,Saipina,0 a 14,1826,943,883
+905,Santa Cruz,Manuel María Caballero,Saipina,15 a 64,3813,1982,1831
+906,Santa Cruz,Manuel María Caballero,Saipina,65 o mas,409,186,223
+907,Santa Cruz,Germán Busch,Puerto Suárez,0 a 14,4666,2421,2245
+908,Santa Cruz,Germán Busch,Puerto Suárez,15 a 64,11690,6452,5238
+909,Santa Cruz,Germán Busch,Puerto Suárez,65 o mas,1061,551,510
+910,Santa Cruz,Germán Busch,Puerto Quijarro,0 a 14,4920,2504,2416
+911,Santa Cruz,Germán Busch,Puerto Quijarro,15 a 64,12291,6482,5809
+912,Santa Cruz,Germán Busch,Puerto Quijarro,65 o mas,763,395,368
+913,Santa Cruz,Germán Busch,El Carmen Rivero Tórrez,0 a 14,3046,1528,1518
+914,Santa Cruz,Germán Busch,El Carmen Rivero Tórrez,15 a 64,5272,2878,2394
+915,Santa Cruz,Germán Busch,El Carmen Rivero Tórrez,65 o mas,498,284,214
+916,Santa Cruz,Guarayos,Ascención de Guarayos,0 a 14,10949,5623,5326
+917,Santa Cruz,Guarayos,Ascención de Guarayos,15 a 64,21593,11682,9911
+918,Santa Cruz,Guarayos,Ascención de Guarayos,65 o mas,1537,873,664
+919,Santa Cruz,Guarayos,Urubichá,0 a 14,2080,1035,1045
+920,Santa Cruz,Guarayos,Urubichá,15 a 64,4082,2118,1964
+921,Santa Cruz,Guarayos,Urubichá,65 o mas,393,198,195
+922,Santa Cruz,Guarayos,El Puente,0 a 14,4794,2483,2311
+923,Santa Cruz,Guarayos,El Puente,15 a 64,11607,6790,4817
+924,Santa Cruz,Guarayos,El Puente,65 o mas,889,551,338
+925,Beni,Cercado,Trinidad,0 a 14,37425,19211,18214
+926,Beni,Cercado,Trinidad,15 a 64,84270,42057,42213
+927,Beni,Cercado,Trinidad,65 o mas,6894,3387,3507
+928,Beni,Cercado,San Javier,0 a 14,2600,1377,1223
+929,Beni,Cercado,San Javier,15 a 64,4959,2876,2083
+930,Beni,Cercado,San Javier,65 o mas,354,232,122
+931,Beni,Vaca Diez,Riberalta,0 a 14,38339,19385,18954
+932,Beni,Vaca Diez,Riberalta,15 a 64,66852,33500,33352
+933,Beni,Vaca Diez,Riberalta,65 o mas,5111,2659,2452
+934,Beni,Vaca Diez,Guayaramerín,0 a 14,13195,6674,6521
+935,Beni,Vaca Diez,Guayaramerín,15 a 64,26253,13568,12685
+936,Beni,Vaca Diez,Guayaramerín,65 o mas,2583,1321,1262
+937,Beni,General José Ballivián,Reyes,0 a 14,4047,2072,1975
+938,Beni,General José Ballivián,Reyes,15 a 64,6698,3524,3174
+939,Beni,General José Ballivián,Reyes,65 o mas,733,403,330
+940,Beni,General José Ballivián,San Borja,0 a 14,17456,8879,8577
+941,Beni,General José Ballivián,San Borja,15 a 64,25899,13298,12601
+942,Beni,General José Ballivián,San Borja,65 o mas,2443,1295,1148
+943,Beni,General José Ballivián,Santa Rosa,0 a 14,4170,2139,2031
+944,Beni,General José Ballivián,Santa Rosa,15 a 64,6411,3404,3007
+945,Beni,General José Ballivián,Santa Rosa,65 o mas,541,303,238
+946,Beni,General José Ballivián,Puerto Menor de Rurrenabaque,0 a 14,7098,3592,3506
+947,Beni,General José Ballivián,Puerto Menor de Rurrenabaque,15 a 64,13035,6795,6240
+948,Beni,General José Ballivián,Puerto Menor de Rurrenabaque,65 o mas,1107,618,489
+949,Beni,Yacuma,Santa Ana,0 a 14,6503,3357,3146
+950,Beni,Yacuma,Santa Ana,15 a 64,10534,5464,5070
+951,Beni,Yacuma,Santa Ana,65 o mas,1051,550,501
+952,Beni,Yacuma,Exaltación,0 a 14,2473,1284,1189
+953,Beni,Yacuma,Exaltación,15 a 64,5239,2957,2282
+954,Beni,Yacuma,Exaltación,65 o mas,300,172,128
+955,Beni,Moxos,San Ignacio,0 a 14,8159,4245,3914
+956,Beni,Moxos,San Ignacio,15 a 64,12224,6415,5809
+957,Beni,Moxos,San Ignacio,65 o mas,1201,645,556
+958,Beni,Marbán,Loreto,0 a 14,1623,845,778
+959,Beni,Marbán,Loreto,15 a 64,2416,1275,1141
+960,Beni,Marbán,Loreto,65 o mas,230,127,103
+961,Beni,Marbán,San Andrés,0 a 14,4516,2335,2181
+962,Beni,Marbán,San Andrés,15 a 64,10308,5965,4343
+963,Beni,Marbán,San Andrés,65 o mas,746,469,277
+964,Beni,Mamoré,San Joaquín,0 a 14,2254,1168,1086
+965,Beni,Mamoré,San Joaquín,15 a 64,4187,2294,1893
+966,Beni,Mamoré,San Joaquín,65 o mas,367,206,161
+967,Beni,Mamoré,San Ramón,0 a 14,1772,924,848
+968,Beni,Mamoré,San Ramón,15 a 64,3389,1844,1545
+969,Beni,Mamoré,San Ramón,65 o mas,328,170,158
+970,Beni,Mamoré,Puerto Siles,0 a 14,380,198,182
+971,Beni,Mamoré,Puerto Siles,15 a 64,662,371,291
+972,Beni,Mamoré,Puerto Siles,65 o mas,49,30,19
+973,Beni,Iténez,Magdalena,0 a 14,4456,2318,2138
+974,Beni,Iténez,Magdalena,15 a 64,7528,3969,3559
+975,Beni,Iténez,Magdalena,65 o mas,801,455,346
+976,Beni,Iténez,Baures,0 a 14,1959,1057,902
+977,Beni,Iténez,Baures,15 a 64,5011,2963,2048
+978,Beni,Iténez,Baures,65 o mas,518,289,229
+979,Beni,Iténez,Huacaraje,0 a 14,1320,667,653
+980,Beni,Iténez,Huacaraje,15 a 64,2963,1658,1305
+981,Beni,Iténez,Huacaraje,65 o mas,347,202,145
+982,Beni,Territorio Indígena Multiétnico,TIOC-Territorio Indígena Multiétnico,0 a 14,1657,865,792
+983,Beni,Territorio Indígena Multiétnico,TIOC-Territorio Indígena Multiétnico,15 a 64,2146,1174,972
+984,Beni,Territorio Indígena Multiétnico,TIOC-Territorio Indígena Multiétnico,65 o mas,170,99,71
+985,Pando,Nicolás Suárez,Cobija,0 a 14,15994,8141,7853
+986,Pando,Nicolás Suárez,Cobija,15 a 64,36914,18840,18074
+987,Pando,Nicolás Suárez,Cobija,65 o mas,2206,1140,1066
+988,Pando,Nicolás Suárez,Porvenir,0 a 14,2999,1433,1566
+989,Pando,Nicolás Suárez,Porvenir,15 a 64,5993,3013,2980
+990,Pando,Nicolás Suárez,Porvenir,65 o mas,361,208,153
+991,Pando,Nicolás Suárez,Bolpebra,0 a 14,721,358,363
+992,Pando,Nicolás Suárez,Bolpebra,15 a 64,1609,961,648
+993,Pando,Nicolás Suárez,Bolpebra,65 o mas,107,75,32
+994,Pando,Nicolás Suárez,Bella Flor,0 a 14,1050,557,493
+995,Pando,Nicolás Suárez,Bella Flor,15 a 64,2440,1461,979
+996,Pando,Nicolás Suárez,Bella Flor,65 o mas,140,89,51
+997,Pando,Manuripi,Puerto Rico,0 a 14,2354,1217,1137
+998,Pando,Manuripi,Puerto Rico,15 a 64,4730,2701,2029
+999,Pando,Manuripi,Puerto Rico,65 o mas,283,181,102
+1000,Pando,Manuripi,San Pedro,0 a 14,1307,586,721
+1001,Pando,Manuripi,San Pedro,15 a 64,2119,1168,951
+1002,Pando,Manuripi,San Pedro,65 o mas,92,57,35
+1003,Pando,Manuripi,Filadelfia,0 a 14,2635,1386,1249
+1004,Pando,Manuripi,Filadelfia,15 a 64,5133,2923,2210
+1005,Pando,Manuripi,Filadelfia,65 o mas,277,178,99
+1006,Pando,Madre de Dios,Puerto Gonzalo Moreno,0 a 14,4163,2160,2003
+1007,Pando,Madre de Dios,Puerto Gonzalo Moreno,15 a 64,7766,4097,3669
+1008,Pando,Madre de Dios,Puerto Gonzalo Moreno,65 o mas,502,292,210
+1009,Pando,Madre de Dios,San Lorenzo,0 a 14,3775,1936,1839
+1010,Pando,Madre de Dios,San Lorenzo,15 a 64,5825,3184,2641
+1011,Pando,Madre de Dios,San Lorenzo,65 o mas,232,141,91
+1012,Pando,Madre de Dios,Sena,0 a 14,4009,2021,1988
+1013,Pando,Madre de Dios,Sena,15 a 64,6261,3495,2766
+1014,Pando,Madre de Dios,Sena,65 o mas,252,167,85
+1015,Pando,Abuná,Santa Rosa,0 a 14,1003,543,460
+1016,Pando,Abuná,Santa Rosa,15 a 64,1800,1050,750
+1017,Pando,Abuná,Santa Rosa,65 o mas,86,54,32
+1018,Pando,Abuná,Ingavi,0 a 14,908,469,439
+1019,Pando,Abuná,Ingavi,15 a 64,1637,995,642
+1020,Pando,Abuná,Ingavi,65 o mas,55,36,19
+1021,Pando,Federico Román,Nueva Esperanza,0 a 14,569,299,270
+1022,Pando,Federico Román,Nueva Esperanza,15 a 64,964,535,429
+1023,Pando,Federico Román,Nueva Esperanza,65 o mas,65,40,25
+1024,Pando,Federico Román,Villa Nueva,0 a 14,919,473,446
+1025,Pando,Federico Román,Villa Nueva,15 a 64,1511,825,686
+1026,Pando,Federico Román,Villa Nueva,65 o mas,81,48,33
+1027,Pando,Federico Román,Santos Mercado,0 a 14,718,342,376
+1028,Pando,Federico Román,Santos Mercado,15 a 64,1576,930,646
+1029,Pando,Federico Román,Santos Mercado,65 o mas,53,34,19
